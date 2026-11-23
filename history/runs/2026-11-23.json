@@ -1,0 +1,14 @@
+{
+  "started_at": "2026-11-23T19:45:16Z",
+  "finished_at": "2026-11-23T19:47:32Z",
+  "status": "success",
+  "bootstrap": false,
+  "total": 726,
+  "new": 0,
+  "updated": 0,
+  "unchanged": 676,
+  "missing": 50,
+  "missing_pdf": 0,
+  "removed": 0,
+  "events_count": 0
+}

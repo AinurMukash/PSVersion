@@ -1,9 +1,9 @@
 {
-  "last_sync": "2026-11-16T17:49:56Z",
+  "last_sync": "2026-11-23T19:45:16Z",
   "total_standards": 726,
-  "new_this_run": 1,
+  "new_this_run": 0,
   "updated_this_run": 0,
-  "unchanged": 725,
-  "missing": 0,
+  "unchanged": 676,
+  "missing": 50,
   "missing_pdf": 0
 }
