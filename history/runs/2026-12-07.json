@@ -1,0 +1,14 @@
+{
+  "started_at": "2026-12-07T21:18:51Z",
+  "finished_at": "2026-12-07T21:21:12Z",
+  "status": "success",
+  "bootstrap": false,
+  "total": 728,
+  "new": 2,
+  "updated": 0,
+  "unchanged": 691,
+  "missing": 35,
+  "missing_pdf": 0,
+  "removed": 0,
+  "events_count": 2
+}

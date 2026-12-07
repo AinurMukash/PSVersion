@@ -2,6 +2,85 @@
 
 > Все зафиксированные изменения в реестре профессиональных стандартов Enbek.kz.
 
+## 2026-12-07
+
+- **`NEW`** [R90020131](docs/standards/2072.md) — 
+  - `schema_version`: `None` → `1`
+  - `enbek_id`: `None` → `2072`
+  - `code`: `None` → `R90020131`
+  - `title`: `None` → `Художник-график`
+  - `government_body`: `None` → `Министерство культуры и информации Республики Казахстан`
+  - `description`: `None` → `Художник-график (далее – профессиональный стандарт) разработан в соответствии с пунктом 5 статьи 5 Закона Республики Казахстан "О профессиональных квалификациях", в том числе обучения персонала на предприятиях, признания профессиональной квалификации работников и выпускников организаций образования и решений широкого круга задач в области управления персоналом в организациях и на предприятиях, применяется в области Министерства культуры и информации Республики Казахстан.`
+  - `version`: `None` → `1`
+  - `year`: `None` → `2024`
+  - `revision_date`: `None` → `2027-12-01`
+  - `oked.section_code`: `None` → `R`
+  - `oked.section_name`: `None` → `Искусство, развлечения и отдых`
+  - `oked.division_code` изменено
+  - `oked.division_name` изменено
+  - `oked.group_code` изменено
+  - `oked.group_name` изменено
+  - `oked.class_code` изменено
+  - `oked.class_name` изменено
+  - `oked.subclass_code`: `None` → `90020`
+  - `oked.subclass_name`: `None` → `Деятельность, способствующая проведению культурно-зрелищных мероприятий`
+  - `professions[0].name`: `None` → `Художник`
+  - `professions[0].ork_level`: `None` → `4`
+  - `categories.official.oked[0]`: `None` → `R`
+  - `categories.official.oked[1]`: `None` → `90020`
+  - `categories.official.government_body`: `None` → `Министерство культуры и информации Республики Казахстан`
+  - `categories.official.ork_levels[0]`: `None` → `4`
+  - `categories.official.year`: `None` → `2024`
+  - `categories.official.version`: `None` → `1`
+  - `categories.official.lifecycle_state`: `None` → `ACTIVE`
+  - `source.registry_url` изменено
+  - `source.page_url`: `None` → `https://career.enbek.kz/ru/api/professionalstandart/2072`
+  - `source.pdf_url`: `None` → `https://career.enbek.kz/ru/api/professionalstandart/2072/download`
+  - `hashes.metadata_sha256`: `None` → `1be8259537a51d5a58a1be6f49bc5ced431e34331750621594f1e33e6ce7dfc8`
+  - `hashes.pdf_sha256`: `None` → `16e841927266a8c53388a20b701f1396a131bf7139ba28d8e971e31d1d642b84`
+  - `hashes.normalized_sha256`: `None` → `c687aafd1dbfd05853606438ffcf3f699cab338dc9af8a537f9849b88f9f3c13`
+  - `timestamps.first_seen_at`: `None` → `2026-12-07T21:18:51Z`
+  - `timestamps.last_seen_at`: `None` → `2026-12-07T21:18:51Z`
+  - `timestamps.last_changed_at`: `None` → `2026-12-07T21:18:51Z`
+- **`NEW`** [R90011132](docs/standards/2070.md) — 
+  - `schema_version`: `None` → `1`
+  - `enbek_id`: `None` → `2070`
+  - `code`: `None` → `R90011132`
+  - `title`: `None` → `Артист ансамбля танца`
+  - `government_body`: `None` → `Министерство культуры и информации Республики Казахстан`
+  - `description`: `None` → `Профессиональный стандарт "Артист ансамбля танца" (далее – профессиональный стандарт) разработан в соответствии с пунктом 5 статьи 5 Закона Республики Казахстан "О профессиональных квалификациях" в целях обучения персонала на предприятиях, признания профессиональной квалификации работников и выпускников организаций образования и решений широкого круга задач в области управления персоналом в организациях и на предприятиях, применяется в сфере культуры.`
+  - `version`: `None` → `1`
+  - `year`: `None` → `2024`
+  - `revision_date`: `None` → `2027-01-01`
+  - `oked.section_code`: `None` → `R`
+  - `oked.section_name`: `None` → `Искусство, развлечения и отдых`
+  - `oked.division_code` изменено
+  - `oked.division_name` изменено
+  - `oked.group_code` изменено
+  - `oked.group_name` изменено
+  - `oked.class_code` изменено
+  - `oked.class_name` изменено
+  - `oked.subclass_code`: `None` → `90012`
+  - `oked.subclass_name`: `None` → `Концертная деятельность`
+  - `professions[0].name`: `None` → `Артист ансамбля танца`
+  - `professions[0].ork_level`: `None` → `4`
+  - `categories.official.oked[0]`: `None` → `R`
+  - `categories.official.oked[1]`: `None` → `90012`
+  - `categories.official.government_body`: `None` → `Министерство культуры и информации Республики Казахстан`
+  - `categories.official.ork_levels[0]`: `None` → `4`
+  - `categories.official.year`: `None` → `2024`
+  - `categories.official.version`: `None` → `1`
+  - `categories.official.lifecycle_state`: `None` → `ACTIVE`
+  - `source.registry_url` изменено
+  - `source.page_url`: `None` → `https://career.enbek.kz/ru/api/professionalstandart/2070`
+  - `source.pdf_url`: `None` → `https://career.enbek.kz/ru/api/professionalstandart/2070/download`
+  - `hashes.metadata_sha256`: `None` → `fd45cd80e81476ebaae5d53c0688d336b19e7d468574a22dda783da1909c73e4`
+  - `hashes.pdf_sha256`: `None` → `9aa64b3e6807206a3a1417f8155d9b0c8578867791be454877a060837c0ec304`
+  - `hashes.normalized_sha256`: `None` → `be6483cb5171efebba5ac3b8097d322d5450d0a1d3bf89eb4cc10d83f83ba614`
+  - `timestamps.first_seen_at`: `None` → `2026-12-07T21:18:51Z`
+  - `timestamps.last_seen_at`: `None` → `2026-12-07T21:18:51Z`
+  - `timestamps.last_changed_at`: `None` → `2026-12-07T21:18:51Z`
+
 ## 2026-11-16
 
 - **`NEW`** [H49312165](docs/standards/1961.md) — 

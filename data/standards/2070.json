@@ -1,0 +1,59 @@
+{
+  "schema_version": "1",
+  "enbek_id": 2070,
+  "code": "R90011132",
+  "title": "Артист ансамбля танца",
+  "government_body": "Министерство культуры и информации Республики Казахстан",
+  "description": "Профессиональный стандарт \"Артист ансамбля танца\" (далее – профессиональный стандарт) разработан в соответствии с пунктом 5 статьи 5 Закона Республики Казахстан \"О профессиональных квалификациях\" в целях обучения персонала на предприятиях, признания профессиональной квалификации работников и выпускников организаций образования и решений широкого круга задач в области управления персоналом в организациях и на предприятиях, применяется в сфере культуры.",
+  "version": 1,
+  "year": 2024,
+  "revision_date": "2027-01-01",
+  "oked": {
+    "section_code": "R",
+    "section_name": "Искусство, развлечения и отдых",
+    "division_code": null,
+    "division_name": null,
+    "group_code": null,
+    "group_name": null,
+    "class_code": null,
+    "class_name": null,
+    "subclass_code": "90012",
+    "subclass_name": "Концертная деятельность"
+  },
+  "professions": [
+    {
+      "name": "Артист ансамбля танца",
+      "ork_level": 4
+    }
+  ],
+  "categories": {
+    "official": {
+      "oked": [
+        "R",
+        "90012"
+      ],
+      "government_body": "Министерство культуры и информации Республики Казахстан",
+      "ork_levels": [
+        4
+      ],
+      "year": 2024,
+      "version": 1,
+      "lifecycle_state": "ACTIVE"
+    }
+  },
+  "source": {
+    "registry_url": null,
+    "page_url": "https://career.enbek.kz/ru/api/professionalstandart/2070",
+    "pdf_url": "https://career.enbek.kz/ru/api/professionalstandart/2070/download"
+  },
+  "hashes": {
+    "metadata_sha256": "fd45cd80e81476ebaae5d53c0688d336b19e7d468574a22dda783da1909c73e4",
+    "pdf_sha256": "9aa64b3e6807206a3a1417f8155d9b0c8578867791be454877a060837c0ec304",
+    "normalized_sha256": "be6483cb5171efebba5ac3b8097d322d5450d0a1d3bf89eb4cc10d83f83ba614"
+  },
+  "timestamps": {
+    "first_seen_at": "2026-12-07T21:18:51Z",
+    "last_seen_at": "2026-12-07T21:18:51Z",
+    "last_changed_at": "2026-12-07T21:18:51Z"
+  }
+}
