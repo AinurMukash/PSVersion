@@ -1,0 +1,64 @@
+{
+  "schema_version": "1",
+  "enbek_id": 1842,
+  "code": "M72199119",
+  "title": "Геомеханические исследования и мониторинг",
+  "government_body": "Министерство промышленности и строительства Республики Казахстан",
+  "description": "Профессиональный стандарт «Геомеханические исследования и мониторинг» разработан в соответствии со статьей 5 Закона Республики Казахстан «О профессиональных квалификациях». Профессиональный стандарт предназначен для определения уровней квалификаций, необходимых для осуществления работниками определенного вида профессиональной деятельности, в том числе выполнения определенных трудовых функций, а также при разработке образовательных программ организаций высшего, послевузовского, технического и профессионального образования.",
+  "version": 1,
+  "year": 2026,
+  "revision_date": "2029-12-30",
+  "oked": {
+    "section_code": "M",
+    "section_name": "Профессиональная, научная и техническая деятельность",
+    "division_code": null,
+    "division_name": null,
+    "group_code": null,
+    "group_name": null,
+    "class_code": null,
+    "class_name": null,
+    "subclass_code": "72199",
+    "subclass_name": "Прочие исследования и разработки в области естественных и технических наук"
+  },
+  "professions": [
+    {
+      "name": "Инженер-геомеханик",
+      "ork_level": 6
+    },
+    {
+      "name": "Техник-геомеханик",
+      "ork_level": 4
+    }
+  ],
+  "categories": {
+    "official": {
+      "oked": [
+        "M",
+        "72199"
+      ],
+      "government_body": "Министерство промышленности и строительства Республики Казахстан",
+      "ork_levels": [
+        4,
+        6
+      ],
+      "year": 2026,
+      "version": 1,
+      "lifecycle_state": "ACTIVE"
+    }
+  },
+  "source": {
+    "registry_url": null,
+    "page_url": "https://career.enbek.kz/ru/api/professionalstandart/1842",
+    "pdf_url": "https://career.enbek.kz/ru/api/professionalstandart/1842/download"
+  },
+  "hashes": {
+    "metadata_sha256": "cfcd0acae1188e1def30a60bff012c5eb4563f5a21c8c096de855e6ac51d13d2",
+    "pdf_sha256": "ac1a37b59333657cb6ebc24a9e82b5439cb1020f5386f447ce0fc1834a100836",
+    "normalized_sha256": "9d1a22be397951fbf310de22f0385555bd051d6d2ecff12c46a3497c47606387"
+  },
+  "timestamps": {
+    "first_seen_at": "2026-12-15T04:23:00Z",
+    "last_seen_at": "2026-12-15T04:23:00Z",
+    "last_changed_at": "2026-12-15T04:23:00Z"
+  }
+}

@@ -1,0 +1,67 @@
+{
+  "schema_version": "1",
+  "enbek_id": 1711,
+  "code": "H52104158",
+  "title": "Прием, хранение и отпуск газа",
+  "government_body": "Министерство энергетики Республики Казахстан",
+  "description": "Профессиональный стандарт «Прием, хранение и отпуск газа» применяется в газовой промышленности для обеспечения безопасного и эффективного управления процессами приема, хранения и отпуска газа. Экономическая деятельность включает инвестиции в инфраструктуру, обеспечение непрерывной работы системы, оптимизацию процессов и обслуживание клиентов.",
+  "version": 2,
+  "year": 2026,
+  "revision_date": "2029-12-31",
+  "oked": {
+    "section_code": "H",
+    "section_name": "Транспорт и складирование",
+    "division_code": null,
+    "division_name": null,
+    "group_code": null,
+    "group_name": null,
+    "class_code": null,
+    "class_name": null,
+    "subclass_code": "52104",
+    "subclass_name": "Хранение нефти"
+  },
+  "professions": [
+    {
+      "name": "Инженер по эксплуатации оборудования подземных хранилищ газа",
+      "ork_level": 6
+    },
+    {
+      "name": "Начальник оперативно-производственной службы",
+      "ork_level": 6
+    },
+    {
+      "name": "Начальник подземного хранилища газа",
+      "ork_level": 6
+    }
+  ],
+  "categories": {
+    "official": {
+      "oked": [
+        "H",
+        "52104"
+      ],
+      "government_body": "Министерство энергетики Республики Казахстан",
+      "ork_levels": [
+        6
+      ],
+      "year": 2026,
+      "version": 2,
+      "lifecycle_state": "ACTIVE"
+    }
+  },
+  "source": {
+    "registry_url": null,
+    "page_url": "https://career.enbek.kz/ru/api/professionalstandart/1711",
+    "pdf_url": "https://career.enbek.kz/ru/api/professionalstandart/1711/download"
+  },
+  "hashes": {
+    "metadata_sha256": "2d65119ef46b2f07a29e69f7f385a7a6fd3deb67fec215686e73d0363a7ca3b1",
+    "pdf_sha256": "6e084b717964785a34e17166676170a07c0f7727c3b52c17191c4fba733beaee",
+    "normalized_sha256": "61bcd3da6a7cbb3b0b900fc1d88ac49c779582ea331fbaf393d8f41fd60ce43d"
+  },
+  "timestamps": {
+    "first_seen_at": "2026-12-15T04:23:00Z",
+    "last_seen_at": "2026-12-15T04:23:00Z",
+    "last_changed_at": "2026-12-15T04:23:00Z"
+  }
+}

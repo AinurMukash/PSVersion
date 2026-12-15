@@ -2,6 +2,1058 @@
 
 > Все зафиксированные изменения в реестре профессиональных стандартов Enbek.kz.
 
+## 2026-12-15
+
+- **`NEW`** [D35230071](docs/standards/1726.md) — 
+  - `schema_version`: `None` → `1`
+  - `enbek_id`: `None` → `1726`
+  - `code`: `None` → `D35230071`
+  - `title`: `None` → `Прием, хранение и реализация газа`
+  - `government_body`: `None` → `Министерство энергетики Республики Казахстан`
+  - `description`: `None` → `Профессиональный стандарт "Прием, хранение и реализация газа" разработан в соответствии с пунктом 5 статьи 5 Закона Республики Казахстан "О профессиональных квалификациях", для определения требования к специалистам, работающим в сфере приема, хранения и реализации газа. Профессиональный стандарт охватывает такие области, как работа на газовых складах и терминалах, логистика и транспортировка газа, техническое обслуживание газового оборудования, торговля и продажа газа, контроль качества и безопасность. Данный Профессиональный стандарт помогает обеспечить качество и безопасность работы в данной отрасли.`
+  - `version`: `None` → `2`
+  - `year`: `None` → `2023`
+  - `revision_date`: `None` → `2029-12-31`
+  - `oked.section_code`: `None` → `D`
+  - `oked.section_name`: `None` → `Снабжение электроэнергией, газом, паром, горячей водой и  кондиционированным воздухом`
+  - `oked.division_code` изменено
+  - `oked.division_name` изменено
+  - `oked.group_code` изменено
+  - `oked.group_name` изменено
+  - `oked.class_code` изменено
+  - `oked.class_name` изменено
+  - `oked.subclass_code`: `None` → `35230`
+  - `oked.subclass_name`: `None` → `Продажа газообразного топлива по трубопроводам`
+  - `professions[0].name`: `None` → `Наполнитель баллонов`
+  - `professions[0].ork_level`: `None` → `3`
+  - `professions[1].name`: `None` → `Контролер по реализации и учету`
+  - `professions[1].ork_level`: `None` → `4`
+  - `professions[2].name`: `None` → `Контролер печного хозяйства`
+  - `professions[2].ork_level`: `None` → `2`
+  - `professions[3].name`: `None` → `Наполнитель баллонов`
+  - `professions[3].ork_level`: `None` → `2`
+  - `professions[4].name`: `None` → `Контролер печного хозяйства`
+  - `professions[4].ork_level`: `None` → `3`
+  - `professions[5].name`: `None` → `Мастер по техническому обслуживанию станций`
+  - `professions[5].ork_level`: `None` → `5`
+  - `professions[6].name`: `None` → `Слесарь по эксплуатации и ремонту газового оборудования`
+  - `professions[6].ork_level`: `None` → `3`
+  - `professions[7].name`: `None` → `Машинист газораздаточной станции`
+  - `professions[7].ork_level`: `None` → `3`
+  - `professions[8].name`: `None` → `Оператор газгольдерной станции`
+  - `professions[8].ork_level`: `None` → `3`
+  - `professions[9].name`: `None` → `Оператор газгольдерной станции`
+  - `professions[9].ork_level`: `None` → `2`
+  - `professions[10].name`: `None` → `Слесарь по эксплуатации и ремонту газового оборудования`
+  - `professions[10].ork_level`: `None` → `2`
+  - `professions[11].name`: `None` → `Специалист по сбыту газа`
+  - `professions[11].ork_level`: `None` → `6`
+  - `categories.official.oked[0]`: `None` → `D`
+  - `categories.official.oked[1]`: `None` → `35230`
+  - `categories.official.government_body`: `None` → `Министерство энергетики Республики Казахстан`
+  - `categories.official.ork_levels[0]`: `None` → `2`
+  - `categories.official.ork_levels[1]`: `None` → `3`
+  - `categories.official.ork_levels[2]`: `None` → `4`
+  - `categories.official.ork_levels[3]`: `None` → `5`
+  - `categories.official.ork_levels[4]`: `None` → `6`
+  - `categories.official.year`: `None` → `2023`
+  - `categories.official.version`: `None` → `2`
+  - `categories.official.lifecycle_state`: `None` → `ACTIVE`
+  - `source.registry_url` изменено
+  - `source.page_url`: `None` → `https://career.enbek.kz/ru/api/professionalstandart/1726`
+  - `source.pdf_url`: `None` → `https://career.enbek.kz/ru/api/professionalstandart/1726/download`
+  - `hashes.metadata_sha256`: `None` → `e286cd51631665d52d91b1108c7226777bb3920f9c6e7a14aee2e2bc536389c4`
+  - `hashes.pdf_sha256`: `None` → `0000000000000000000000000000000000000000000000000000000000000000`
+  - `hashes.normalized_sha256`: `None` → `6da0270ce02699b9527f135124901d80f04f10724f1115919c14cb16e15d5e07`
+  - `timestamps.first_seen_at`: `None` → `2026-12-15T04:23:00Z`
+  - `timestamps.last_seen_at`: `None` → `2026-12-15T04:23:00Z`
+  - `timestamps.last_changed_at`: `None` → `2026-12-15T04:23:00Z`
+- **`NEW`** [H49500160](docs/standards/1716.md) — 
+  - `schema_version`: `None` → `1`
+  - `enbek_id`: `None` → `1716`
+  - `code`: `None` → `H49500160`
+  - `title`: `None` → `Путевой подогрев нефти`
+  - `government_body`: `None` → `Министерство энергетики Республики Казахстан`
+  - `description`: `None` → `Профессиональный стандарт "Путевой подогрев нефти" разработан в соответствии с пунктом 5 статьи 5 Закона Республики Казахстан "О профессиональных квалификациях" и применяется в области нефтедобычи и транспортировки. Специалисты, соответствующие этому ПС, занимаются проектированием, установкой, эксплуатацией и обслуживанием систем подогрева нефти в трубопроводах для поддержания оптимальной температуры и предотвращения затвердевания нефти в процессе транспортировки. Экономическая деятельность, связанная с этим ПС, включает в себя разработку и внедрение технологий, а также обеспечение безопасности и эффективности транспортировки нефти.`
+  - `version`: `None` → `2`
+  - `year`: `None` → `2026`
+  - `revision_date`: `None` → `2029-12-31`
+  - `oked.section_code`: `None` → `H`
+  - `oked.section_name`: `None` → `Транспорт и складирование`
+  - `oked.division_code` изменено
+  - `oked.division_name` изменено
+  - `oked.group_code` изменено
+  - `oked.group_name` изменено
+  - `oked.class_code` изменено
+  - `oked.class_name` изменено
+  - `oked.subclass_code`: `None` → `49500`
+  - `oked.subclass_name`: `None` → `Деятельность трубопроводного транспорта`
+  - `professions[0].name`: `None` → `Инженер по эксплуатации и обслуживанию газового оборудования`
+  - `professions[0].ork_level`: `None` → `6`
+  - `professions[1].name`: `None` → `Мастер газового хозяйства, печей подогрева и котельных`
+  - `professions[1].ork_level`: `None` → `5`
+  - `professions[2].name`: `None` → `Огнеупорщик`
+  - `professions[2].ork_level`: `None` → `3`
+  - `professions[3].name`: `None` → `Начальник станции подогрева нефти`
+  - `professions[3].ork_level`: `None` → `6`
+  - `professions[4].name`: `None` → `Инженер-технолог печей подогрева нефти`
+  - `professions[4].ork_level`: `None` → `6`
+  - `professions[5].name`: `None` → `Оператор печей подогрева нефти`
+  - `professions[5].ork_level`: `None` → `3`
+  - `professions[6].name`: `None` → `Огнеупорщик`
+  - `professions[6].ork_level`: `None` → `2`
+  - `professions[7].name`: `None` → `Инженер по теплогазоводоснабжению и канализации`
+  - `professions[7].ork_level`: `None` → `6`
+  - `professions[8].name`: `None` → `Техник по подготовке и транспортировке нефти и газа`
+  - `professions[8].ork_level`: `None` → `4`
+  - `categories.official.oked[0]`: `None` → `H`
+  - `categories.official.oked[1]`: `None` → `49500`
+  - `categories.official.government_body`: `None` → `Министерство энергетики Республики Казахстан`
+  - `categories.official.ork_levels[0]`: `None` → `2`
+  - `categories.official.ork_levels[1]`: `None` → `3`
+  - `categories.official.ork_levels[2]`: `None` → `4`
+  - `categories.official.ork_levels[3]`: `None` → `5`
+  - `categories.official.ork_levels[4]`: `None` → `6`
+  - `categories.official.year`: `None` → `2026`
+  - `categories.official.version`: `None` → `2`
+  - `categories.official.lifecycle_state`: `None` → `ACTIVE`
+  - `source.registry_url` изменено
+  - `source.page_url`: `None` → `https://career.enbek.kz/ru/api/professionalstandart/1716`
+  - `source.pdf_url`: `None` → `https://career.enbek.kz/ru/api/professionalstandart/1716/download`
+  - `hashes.metadata_sha256`: `None` → `41dc8a396e7f590fb92211b383e84fbb31c7bc2b348a4ad604addfa7e5ea72f1`
+  - `hashes.pdf_sha256`: `None` → `c45c63ab2b0e88c92768c382ff4d83b6175d6b1e95026afd56a2cbdc29dc8fba`
+  - `hashes.normalized_sha256`: `None` → `8db8fd55cf8a3b523e8200ecb2663b9d26003cc79766141d6ca72f2aa38b930d`
+  - `timestamps.first_seen_at`: `None` → `2026-12-15T04:23:00Z`
+  - `timestamps.last_seen_at`: `None` → `2026-12-15T04:23:00Z`
+  - `timestamps.last_changed_at`: `None` → `2026-12-15T04:23:00Z`
+- **`NEW`** [A01240068](docs/standards/1717.md) — 
+  - `schema_version`: `None` → `1`
+  - `enbek_id`: `None` → `1717`
+  - `code`: `None` → `A01240068`
+  - `title`: `None` → `Садоводческая деятельность`
+  - `government_body`: `None` → `Министерство сельского хозяйства Республики Казахстан`
+  - `description`: `None` → `Профессиональный стандарт «Садоводческая деятельность» разработан в соответствии со статьей 5 Закона Республики Казахстан «О профессиональных квалификациях». 
+Профессиональный стандарт предназначен для определения уровней квалификаций, необходимых для осуществления работниками определенного вида профессиональной деятельности, в том числе выполнения определённых трудовых функций, а также для применения при разработке образовательных программ организаций высшего, послевузовского, технического и профессионального образования.`
+  - `version`: `None` → `2`
+  - `year`: `None` → `2026`
+  - `revision_date`: `None` → `2029-10-26`
+  - `oked.section_code`: `None` → `A`
+  - `oked.section_name`: `None` → `Сельское, лесное и рыбное хозяйство`
+  - `oked.division_code` изменено
+  - `oked.division_name` изменено
+  - `oked.group_code` изменено
+  - `oked.group_name` изменено
+  - `oked.class_code` изменено
+  - `oked.class_name` изменено
+  - `oked.subclass_code`: `None` → `01240`
+  - `oked.subclass_name`: `None` → `Выращивание семечковых и косточковых плодов`
+  - `professions[0].name`: `None` → `Фермер в садоводстве и питомниководстве`
+  - `professions[0].ork_level`: `None` → `4`
+  - `professions[1].name`: `None` → `Тракторист-машинист сельскохозяйственного производства`
+  - `professions[1].ork_level`: `None` → `3`
+  - `professions[2].name`: `None` → `Оператор по обслуживанию и эксплуатации систем капельного орошения`
+  - `professions[2].ork_level`: `None` → `3`
+  - `professions[3].name`: `None` → `Садовод`
+  - `professions[3].ork_level`: `None` → `4`
+  - `professions[4].name`: `None` → `Агроном`
+  - `professions[4].ork_level`: `None` → `6`
+  - `categories.official.oked[0]`: `None` → `A`
+  - `categories.official.oked[1]`: `None` → `01240`
+  - `categories.official.government_body`: `None` → `Министерство сельского хозяйства Республики Казахстан`
+  - `categories.official.ork_levels[0]`: `None` → `3`
+  - `categories.official.ork_levels[1]`: `None` → `4`
+  - `categories.official.ork_levels[2]`: `None` → `6`
+  - `categories.official.year`: `None` → `2026`
+  - `categories.official.version`: `None` → `2`
+  - `categories.official.lifecycle_state`: `None` → `ACTIVE`
+  - `source.registry_url` изменено
+  - `source.page_url`: `None` → `https://career.enbek.kz/ru/api/professionalstandart/1717`
+  - `source.pdf_url`: `None` → `https://career.enbek.kz/ru/api/professionalstandart/1717/download`
+  - `hashes.metadata_sha256`: `None` → `73ed65cceeb9e9bf15af517502f7ca68b27e22d4aef2a21c589233cb61a3265a`
+  - `hashes.pdf_sha256`: `None` → `f75ec965fae40ca52e287f4f9f3fcc655b4c772706fdb28a850e4c1a39c505fa`
+  - `hashes.normalized_sha256`: `None` → `fef95211e2ca3d57d1f49806f6cab2cdaefbdcc938c6aa33c1008c64246a0977`
+  - `timestamps.first_seen_at`: `None` → `2026-12-15T04:23:00Z`
+  - `timestamps.last_seen_at`: `None` → `2026-12-15T04:23:00Z`
+  - `timestamps.last_changed_at`: `None` → `2026-12-15T04:23:00Z`
+- **`NEW`** [H49500163](docs/standards/1757.md) — 
+  - `schema_version`: `None` → `1`
+  - `enbek_id`: `None` → `1757`
+  - `code`: `None` → `H49500163`
+  - `title`: `None` → `Антикоррозийная защита в трубопроводном транспорте (Защита от коррозии)`
+  - `government_body`: `None` → `Министерство энергетики Республики Казахстан`
+  - `description`: `None` → `Профессиональный стандарт «Защита коррозии» разработан в соответствии с пунктом 5 статьи 5 Закона Республики Казахстан «О профессиональных квалификациях» и применяется в области нефтегазовой промышленности. Специалисты, соответствующие этому стандарту, занимаются предотвращением и борьбой с коррозией в нефтегазовых производствах, трубопроводном транспорте, морских платформах и других объектах инфраструктуры нефтегазовой отрасли. Экономическая деятельность, связанная с этим ПС, включает в себя проектирование, монтаж, эксплуатацию и обслуживание систем защиты от коррозии, что напрямую влияет на эффективность и безопасность нефтегазовых предприятий.`
+  - `version`: `None` → `1`
+  - `year`: `None` → `2024`
+  - `revision_date`: `None` → `2027-12-31`
+  - `oked.section_code`: `None` → `H`
+  - `oked.section_name`: `None` → `Транспорт и складирование`
+  - `oked.division_code` изменено
+  - `oked.division_name` изменено
+  - `oked.group_code` изменено
+  - `oked.group_name` изменено
+  - `oked.class_code` изменено
+  - `oked.class_name` изменено
+  - `oked.subclass_code`: `None` → `49500`
+  - `oked.subclass_name`: `None` → `Деятельность трубопроводного транспорта`
+  - `professions[0].name`: `None` → `Инспектор по защите трубопроводов`
+  - `professions[0].ork_level`: `None` → `5`
+  - `professions[1].name`: `None` → `Инженер-проектировщик систем защитных покрытий`
+  - `professions[1].ork_level`: `None` → `6`
+  - `professions[2].name`: `None` → `Эксперт по системам защитных покрытий`
+  - `professions[2].ork_level`: `None` → `7`
+  - `professions[3].name`: `None` → `Машинист машины для изоляции газонефтепродуктопроводов`
+  - `professions[3].ork_level`: `None` → `3`
+  - `professions[4].name`: `None` → `Инженер по борьбе с коррозией`
+  - `professions[4].ork_level`: `None` → `6`
+  - `professions[5].name`: `None` → `Руководитель (подразделения) по борьбе с коррозией`
+  - `professions[5].ork_level`: `None` → `6`
+  - `professions[6].name`: `None` → `Инспектор системы защитных покрытий`
+  - `professions[6].ork_level`: `None` → `5`
+  - `professions[7].name`: `None` → `Инженер по электрохимической защите и воздушным линиям`
+  - `professions[7].ork_level`: `None` → `6`
+  - `categories.official.oked[0]`: `None` → `H`
+  - `categories.official.oked[1]`: `None` → `49500`
+  - `categories.official.government_body`: `None` → `Министерство энергетики Республики Казахстан`
+  - `categories.official.ork_levels[0]`: `None` → `3`
+  - `categories.official.ork_levels[1]`: `None` → `5`
+  - `categories.official.ork_levels[2]`: `None` → `6`
+  - `categories.official.ork_levels[3]`: `None` → `7`
+  - `categories.official.year`: `None` → `2024`
+  - `categories.official.version`: `None` → `1`
+  - `categories.official.lifecycle_state`: `None` → `ACTIVE`
+  - `source.registry_url` изменено
+  - `source.page_url`: `None` → `https://career.enbek.kz/ru/api/professionalstandart/1757`
+  - `source.pdf_url`: `None` → `https://career.enbek.kz/ru/api/professionalstandart/1757/download`
+  - `hashes.metadata_sha256`: `None` → `faa80e0aa54412c5ee88b71e1e283f1114ef89842d671a162914e75e248678df`
+  - `hashes.pdf_sha256`: `None` → `0000000000000000000000000000000000000000000000000000000000000000`
+  - `hashes.normalized_sha256`: `None` → `fa965ecf924c173bd9868941014b8bfb11b726f590e5af8328fbe66395e4dd1d`
+  - `timestamps.first_seen_at`: `None` → `2026-12-15T04:23:00Z`
+  - `timestamps.last_seen_at`: `None` → `2026-12-15T04:23:00Z`
+  - `timestamps.last_changed_at`: `None` → `2026-12-15T04:23:00Z`
+- **`NEW`** [H49500159](docs/standards/1767.md) — 
+  - `schema_version`: `None` → `1`
+  - `enbek_id`: `None` → `1767`
+  - `code`: `None` → `H49500159`
+  - `title`: `None` → `Управление транспортировкой нефти`
+  - `government_body`: `None` → `Министерство энергетики Республики Казахстан`
+  - `description`: `None` → `Профстандарт «Управление транспортировкой нефти» разработан в соответствии с пунктом 5 статьи 5 Закона Республики Казахстан «О профессиональных квалификациях» и применяется в сфере транспортировки нефти по магистральным трубопроводам. Он охватывает виды экономической деятельности, связанные с организацией и управлением процессами транспортировки нефти и нефтепродуктов по различным видам транспорта, включая морской, речной, железнодорожный и автомобильный.`
+  - `version`: `None` → `2`
+  - `year`: `None` → `2026`
+  - `revision_date`: `None` → `2029-12-31`
+  - `oked.section_code`: `None` → `H`
+  - `oked.section_name`: `None` → `Транспорт и складирование`
+  - `oked.division_code` изменено
+  - `oked.division_name` изменено
+  - `oked.group_code` изменено
+  - `oked.group_name` изменено
+  - `oked.class_code` изменено
+  - `oked.class_name` изменено
+  - `oked.subclass_code`: `None` → `52104`
+  - `oked.subclass_name`: `None` → `Хранение нефти`
+  - `professions[0].name`: `None` → `Диспетчер магистральных трубопроводов`
+  - `professions[0].ork_level`: `None` → `6`
+  - `professions[1].name`: `None` → `Инженер по системам обеспечения и контроля качества`
+  - `professions[1].ork_level`: `None` → `6`
+  - `professions[2].name`: `None` → `Начальник главного диспетчерского управления`
+  - `professions[2].ork_level`: `None` → `7`
+  - `categories.official.oked[0]`: `None` → `H`
+  - `categories.official.oked[1]`: `None` → `52104`
+  - `categories.official.government_body`: `None` → `Министерство энергетики Республики Казахстан`
+  - `categories.official.ork_levels[0]`: `None` → `6`
+  - `categories.official.ork_levels[1]`: `None` → `7`
+  - `categories.official.year`: `None` → `2026`
+  - `categories.official.version`: `None` → `2`
+  - `categories.official.lifecycle_state`: `None` → `ACTIVE`
+  - `source.registry_url` изменено
+  - `source.page_url`: `None` → `https://career.enbek.kz/ru/api/professionalstandart/1767`
+  - `source.pdf_url`: `None` → `https://career.enbek.kz/ru/api/professionalstandart/1767/download`
+  - `hashes.metadata_sha256`: `None` → `e1765e63b448e30e84db919d5d9db32d510d4aeb7a430be345460524b5662cb8`
+  - `hashes.pdf_sha256`: `None` → `0000000000000000000000000000000000000000000000000000000000000000`
+  - `hashes.normalized_sha256`: `None` → `14105e6261cdfb935a2b80419551d38d194dc91c2302254caa2eabc243faf542`
+  - `timestamps.first_seen_at`: `None` → `2026-12-15T04:23:00Z`
+  - `timestamps.last_seen_at`: `None` → `2026-12-15T04:23:00Z`
+  - `timestamps.last_changed_at`: `None` → `2026-12-15T04:23:00Z`
+- **`NEW`** [M71124117](docs/standards/1705.md) — 
+  - `schema_version`: `None` → `1`
+  - `enbek_id`: `None` → `1705`
+  - `code`: `None` → `M71124117`
+  - `title`: `None` → `Кадастр`
+  - `government_body`: `None` → `Министерство сельского хозяйства Республики Казахстан`
+  - `description`: `None` → `Профессиональный стандарт «Кадастр» разработан в соответствии со статьей 5 Закона Республики Казахстан «О профессиональных квалификациях».
+Профессиональный стандарт предназначен для определения требований к квалификациям работников, необходимых для осуществления определенного вида профессиональной деятельности, включая выполнение соответствующих трудовых функций, а также для применения при разработке образовательных программ организаций технического и профессионального, послесреднего, высшего и послевузовского образования.`
+  - `version`: `None` → `1`
+  - `year`: `None` → `2026`
+  - `revision_date`: `None` → `2029-11-04`
+  - `oked.section_code`: `None` → `M`
+  - `oked.section_name`: `None` → `Профессиональная, научная и техническая деятельность`
+  - `oked.division_code` изменено
+  - `oked.division_name` изменено
+  - `oked.group_code` изменено
+  - `oked.group_name` изменено
+  - `oked.class_code` изменено
+  - `oked.class_name` изменено
+  - `oked.subclass_code`: `None` → `71126`
+  - `oked.subclass_name`: `None` → `Деятельность в области инженерных изысканий и предоставление технических консультаций в этой области для объектов атомной промышленности и атомной энергетики`
+  - `professions[0].name`: `None` → `Регистратор (в системе кадастра)`
+  - `professions[0].ork_level`: `None` → `5`
+  - `professions[1].name`: `None` → `Инженер по кадастру`
+  - `professions[1].ork_level`: `None` → `6`
+  - `professions[2].name`: `None` → `Техник по земельному кадастру`
+  - `professions[2].ork_level`: `None` → `4`
+  - `professions[3].name`: `None` → `Инженер по учету и мониторингу использования земель`
+  - `professions[3].ork_level`: `None` → `7`
+  - `professions[4].name`: `None` → `Техник кадастровой оценки`
+  - `professions[4].ork_level`: `None` → `4`
+  - `professions[5].name`: `None` → `Техник по кадастру`
+  - `professions[5].ork_level`: `None` → `4`
+  - `professions[6].name`: `None` → `Инженер по земельному кадастру`
+  - `professions[6].ork_level`: `None` → `6`
+  - `categories.official.oked[0]`: `None` → `M`
+  - `categories.official.oked[1]`: `None` → `71126`
+  - `categories.official.government_body`: `None` → `Министерство сельского хозяйства Республики Казахстан`
+  - `categories.official.ork_levels[0]`: `None` → `4`
+  - `categories.official.ork_levels[1]`: `None` → `5`
+  - `categories.official.ork_levels[2]`: `None` → `6`
+  - `categories.official.ork_levels[3]`: `None` → `7`
+  - `categories.official.year`: `None` → `2026`
+  - `categories.official.version`: `None` → `1`
+  - `categories.official.lifecycle_state`: `None` → `ACTIVE`
+  - `source.registry_url` изменено
+  - `source.page_url`: `None` → `https://career.enbek.kz/ru/api/professionalstandart/1705`
+  - `source.pdf_url`: `None` → `https://career.enbek.kz/ru/api/professionalstandart/1705/download`
+  - `hashes.metadata_sha256`: `None` → `88405b395749109a6bb044caa1f9ba8caf1efdaeee9d049ec95d846bf348244a`
+  - `hashes.pdf_sha256`: `None` → `31e9a99028d078bf22eef3f83eb21ca5cdbec9b2ee21bf578b526659875a1a40`
+  - `hashes.normalized_sha256`: `None` → `7839b534b577b4528ee94b296c8e13746c846ff3b34f299401c55cc1f77ff730`
+  - `timestamps.first_seen_at`: `None` → `2026-12-15T04:23:00Z`
+  - `timestamps.last_seen_at`: `None` → `2026-12-15T04:23:00Z`
+  - `timestamps.last_changed_at`: `None` → `2026-12-15T04:23:00Z`
+- **`NEW`** [A01161069](docs/standards/1839.md) — 
+  - `schema_version`: `None` → `1`
+  - `enbek_id`: `None` → `1839`
+  - `code`: `None` → `A01161069`
+  - `title`: `None` → `Выращивание хлопка-сырца`
+  - `government_body`: `None` → `Министерство сельского хозяйства Республики Казахстан`
+  - `description`: `None` → `Профессиональный стандарт «Выращивание хлопка-сырца» разработан в соответствии со статьей 5 Закона Республики Казахстан «О профессиональных квалификациях». 
+Профессиональный стандарт предназначен для определения уровней квалификаций, необходимых для осуществления работниками определенного вида профессиональной деятельности, в том числе выполнения определенных трудовых функций, а также при разработке образовательных программ организаций высшего, послевузовского, технического и профессионального образования.`
+  - `version`: `None` → `2`
+  - `year`: `None` → `2026`
+  - `revision_date`: `None` → `2029-10-26`
+  - `oked.section_code`: `None` → `A`
+  - `oked.section_name`: `None` → `Сельское, лесное и рыбное хозяйство`
+  - `oked.division_code` изменено
+  - `oked.division_name` изменено
+  - `oked.group_code` изменено
+  - `oked.group_name` изменено
+  - `oked.class_code` изменено
+  - `oked.class_name` изменено
+  - `oked.subclass_code`: `None` → `01162`
+  - `oked.subclass_name`: `None` → `Выращивание прядильных культур и их семян`
+  - `professions[0].name`: `None` → `Техник-мелиоратор`
+  - `professions[0].ork_level`: `None` → `5`
+  - `professions[1].name`: `None` → `Агроном по орошаемому земле- и водопользованию`
+  - `professions[1].ork_level`: `None` → `6`
+  - `professions[2].name`: `None` → `Работник по борьбе с вредителями`
+  - `professions[2].ork_level`: `None` → `3`
+  - `professions[3].name`: `None` → `Протравщик хлопковых семян`
+  - `professions[3].ork_level`: `None` → `4`
+  - `professions[4].name`: `None` → `Квалифицированный сельскохозяйственный рабочий (полевые культуры)`
+  - `professions[4].ork_level`: `None` → `4`
+  - `professions[5].name`: `None` → `Агроном по защите растений`
+  - `professions[5].ork_level`: `None` → `6`
+  - `categories.official.oked[0]`: `None` → `A`
+  - `categories.official.oked[1]`: `None` → `01162`
+  - `categories.official.government_body`: `None` → `Министерство сельского хозяйства Республики Казахстан`
+  - `categories.official.ork_levels[0]`: `None` → `3`
+  - `categories.official.ork_levels[1]`: `None` → `4`
+  - `categories.official.ork_levels[2]`: `None` → `5`
+  - `categories.official.ork_levels[3]`: `None` → `6`
+  - `categories.official.year`: `None` → `2026`
+  - `categories.official.version`: `None` → `2`
+  - `categories.official.lifecycle_state`: `None` → `ACTIVE`
+  - `source.registry_url` изменено
+  - `source.page_url`: `None` → `https://career.enbek.kz/ru/api/professionalstandart/1839`
+  - `source.pdf_url`: `None` → `https://career.enbek.kz/ru/api/professionalstandart/1839/download`
+  - `hashes.metadata_sha256`: `None` → `d73cbb107dfd033c0745b51035102ded30989f96a70b46ae9691d5443434f4c4`
+  - `hashes.pdf_sha256`: `None` → `8998978a6bbbaa8558f3f8cc56a2e0ff4a136dee37b41be4f9f01f3177c794eb`
+  - `hashes.normalized_sha256`: `None` → `d2efcbee2532fea9f5f524a3e13bc19b47f93771537be02ab6264d6e51a66ff6`
+  - `timestamps.first_seen_at`: `None` → `2026-12-15T04:23:00Z`
+  - `timestamps.last_seen_at`: `None` → `2026-12-15T04:23:00Z`
+  - `timestamps.last_changed_at`: `None` → `2026-12-15T04:23:00Z`
+- **`NEW`** [A01240063](docs/standards/1661.md) — 
+  - `schema_version`: `None` → `1`
+  - `enbek_id`: `None` → `1661`
+  - `code`: `None` → `A01240063`
+  - `title`: `None` → `Деятельность питомников`
+  - `government_body`: `None` → `Министерство сельского хозяйства Республики Казахстан`
+  - `description`: `None` → `Профессиональный стандарт «Деятельность питомников» разработан в соответствии со статьей 5 Закона Республики Казахстан                                                       «О профессиональных квалификациях». 
+Профессиональный стандарт предназначен для определения уровней квалификаций, необходимых для осуществления работниками определенного вида профессиональной деятельности, в том числе выполнения определенных трудовых функций, а также для применения при разработке образовательных программ организаций высшего, послевузовского, технического и профессионального образования.`
+  - `version`: `None` → `2`
+  - `year`: `None` → `2026`
+  - `revision_date`: `None` → `2029-10-26`
+  - `oked.section_code`: `None` → `A`
+  - `oked.section_name`: `None` → `Сельское, лесное и рыбное хозяйство`
+  - `oked.division_code` изменено
+  - `oked.division_name` изменено
+  - `oked.group_code` изменено
+  - `oked.group_name` изменено
+  - `oked.class_code` изменено
+  - `oked.class_name` изменено
+  - `oked.subclass_code`: `None` → `01240`
+  - `oked.subclass_name`: `None` → `Выращивание семечковых и косточковых плодов`
+  - `professions[0].name`: `None` → `Рабочий по выращиванию и использованию пестицидов`
+  - `professions[0].ork_level`: `None` → `4`
+  - `professions[1].name`: `None` → `Лаборант семенной лаборатории`
+  - `professions[1].ork_level`: `None` → `5`
+  - `professions[2].name`: `None` → `Рабочий по уборке урожая`
+  - `professions[2].ork_level`: `None` → `2`
+  - `professions[3].name`: `None` → `Фермер в садоводстве и питомниководстве`
+  - `professions[3].ork_level`: `None` → `4`
+  - `professions[4].name`: `None` → `Семеновод`
+  - `professions[4].ork_level`: `None` → `4`
+  - `professions[5].name`: `None` → `Агроном (средней квалификации)`
+  - `professions[5].ork_level`: `None` → `5`
+  - `professions[6].name`: `None` → `Агроном-почвовед`
+  - `professions[6].ork_level`: `None` → `6`
+  - `professions[7].name`: `None` → `Заведующий питомником`
+  - `professions[7].ork_level`: `None` → `7`
+  - `professions[8].name`: `None` → `Супервайзер (бригадир) питомника`
+  - `professions[8].ork_level`: `None` → `4`
+  - `categories.official.oked[0]`: `None` → `A`
+  - `categories.official.oked[1]`: `None` → `01240`
+  - `categories.official.government_body`: `None` → `Министерство сельского хозяйства Республики Казахстан`
+  - `categories.official.ork_levels[0]`: `None` → `2`
+  - `categories.official.ork_levels[1]`: `None` → `4`
+  - `categories.official.ork_levels[2]`: `None` → `5`
+  - `categories.official.ork_levels[3]`: `None` → `6`
+  - `categories.official.ork_levels[4]`: `None` → `7`
+  - `categories.official.year`: `None` → `2026`
+  - `categories.official.version`: `None` → `2`
+  - `categories.official.lifecycle_state`: `None` → `ACTIVE`
+  - `source.registry_url` изменено
+  - `source.page_url`: `None` → `https://career.enbek.kz/ru/api/professionalstandart/1661`
+  - `source.pdf_url`: `None` → `https://career.enbek.kz/ru/api/professionalstandart/1661/download`
+  - `hashes.metadata_sha256`: `None` → `e8a6d45739138869f47bb3af5b65ad0a7ca2f83fa3e79c55549cef8d12c3721f`
+  - `hashes.pdf_sha256`: `None` → `321ec84e100f7bc2c0896f9005e99b5dc21c141ecb1ccfd2687c553f92445324`
+  - `hashes.normalized_sha256`: `None` → `7ac66223151b616d5c32d1f54b64f5a5954cea4a2fb56b584e9aebd86abf794a`
+  - `timestamps.first_seen_at`: `None` → `2026-12-15T04:23:00Z`
+  - `timestamps.last_seen_at`: `None` → `2026-12-15T04:23:00Z`
+  - `timestamps.last_changed_at`: `None` → `2026-12-15T04:23:00Z`
+- **`NEW`** [H49500162](docs/standards/1710.md) — 
+  - `schema_version`: `None` → `1`
+  - `enbek_id`: `None` → `1710`
+  - `code`: `None` → `H49500162`
+  - `title`: `None` → `Управление транспортом газа`
+  - `government_body`: `None` → `Министерство энергетики Республики Казахстан`
+  - `description`: `None` → `Профессиональный стандарт «Управление транспортом газа» разработан в соответствии со статьей 5 Закона Республики Казахстан «О профессиональных квалификациях» и применяется в сфере магистрального транспорта газа для признания профессиональной квалификации работников, определения содержания труда, проведения независимой оценки квалификаций и решения задач кадрового и производственного планирования.`
+  - `version`: `None` → `3`
+  - `year`: `None` → `2026`
+  - `revision_date`: `None` → `2029-12-31`
+  - `oked.section_code`: `None` → `H`
+  - `oked.section_name`: `None` → `Транспорт и складирование`
+  - `oked.division_code` изменено
+  - `oked.division_name` изменено
+  - `oked.group_code` изменено
+  - `oked.group_name` изменено
+  - `oked.class_code` изменено
+  - `oked.class_name` изменено
+  - `oked.subclass_code`: `None` → `49500`
+  - `oked.subclass_name`: `None` → `Деятельность трубопроводного транспорта`
+  - `professions[0].name`: `None` → `Начальник производственно-технического отдела`
+  - `professions[0].ork_level`: `None` → `6`
+  - `professions[1].name`: `None` → `Инженер по учету газа`
+  - `professions[1].ork_level`: `None` → `6`
+  - `professions[2].name`: `None` → `Инженер по организации управления производством`
+  - `professions[2].ork_level`: `None` → `6`
+  - `professions[3].name`: `None` → `Начальник линейно- производственного управления`
+  - `professions[3].ork_level`: `None` → `6`
+  - `professions[4].name`: `None` → `Начальник производственно-технической службы`
+  - `professions[4].ork_level`: `None` → `6`
+  - `professions[5].name`: `None` → `Инженер на производстве`
+  - `professions[5].ork_level`: `None` → `6`
+  - `categories.official.oked[0]`: `None` → `H`
+  - `categories.official.oked[1]`: `None` → `49500`
+  - `categories.official.government_body`: `None` → `Министерство энергетики Республики Казахстан`
+  - `categories.official.ork_levels[0]`: `None` → `6`
+  - `categories.official.year`: `None` → `2026`
+  - `categories.official.version`: `None` → `3`
+  - `categories.official.lifecycle_state`: `None` → `ACTIVE`
+  - `source.registry_url` изменено
+  - `source.page_url`: `None` → `https://career.enbek.kz/ru/api/professionalstandart/1710`
+  - `source.pdf_url`: `None` → `https://career.enbek.kz/ru/api/professionalstandart/1710/download`
+  - `hashes.metadata_sha256`: `None` → `baf0970dea88f21211b818112ca178a93b2c6c0668a8f3ef18071615dc4e1da8`
+  - `hashes.pdf_sha256`: `None` → `f22233df16a13d0d0ac52791c95a3b8ea577c3dabce8c64d9ca67cf94f28ad8c`
+  - `hashes.normalized_sha256`: `None` → `a68d0561aef6ee1fa86154a455778a12ecceed9bdfbf484b8a283e0bd50d97b8`
+  - `timestamps.first_seen_at`: `None` → `2026-12-15T04:23:00Z`
+  - `timestamps.last_seen_at`: `None` → `2026-12-15T04:23:00Z`
+  - `timestamps.last_changed_at`: `None` → `2026-12-15T04:23:00Z`
+- **`NEW`** [A01420067](docs/standards/1699.md) — 
+  - `schema_version`: `None` → `1`
+  - `enbek_id`: `None` → `1699`
+  - `code`: `None` → `A01420067`
+  - `title`: `None` → `Производство говядины`
+  - `government_body`: `None` → `Министерство сельского хозяйства Республики Казахстан`
+  - `description`: `None` → `Профессиональный стандарт «Производство говядины» разработан в соответствии со статьей 5 Закона Республики Казахстан «О профессиональных квалификациях». 
+Профессиональный стандарт предназначен для определения уровней квалификаций, необходимых для осуществления работниками определенного вида профессиональной деятельности, в том числе выполнения определённых трудовых функций, а также для применения при разработке образовательных программ организаций высшего, послевузовского, технического и профессионального образования.`
+  - `version`: `None` → `2`
+  - `year`: `None` → `2026`
+  - `revision_date`: `None` → `2029-10-10`
+  - `oked.section_code`: `None` → `A`
+  - `oked.section_name`: `None` → `Сельское, лесное и рыбное хозяйство`
+  - `oked.division_code` изменено
+  - `oked.division_name` изменено
+  - `oked.group_code` изменено
+  - `oked.group_name` изменено
+  - `oked.class_code` изменено
+  - `oked.class_name` изменено
+  - `oked.subclass_code`: `None` → `01420`
+  - `oked.subclass_name`: `None` → `Разведение прочего крупного рогатого скота и буйволов`
+  - `professions[0].name`: `None` → `Заведующий отделением (в сельском хозяйстве)`
+  - `professions[0].ork_level`: `None` → `7`
+  - `professions[1].name`: `None` → `Техник-осеменатор в животноводстве`
+  - `professions[1].ork_level`: `None` → `4`
+  - `professions[2].name`: `None` → `Главный инженер (в сельском хозяйстве)`
+  - `professions[2].ork_level`: `None` → `8`
+  - `professions[3].name`: `None` → `Управляющий отделением (фермой, сельскохозяйственным участком)`
+  - `professions[3].ork_level`: `None` → `7`
+  - `professions[4].name`: `None` → `Ветеринарный техник`
+  - `professions[4].ork_level`: `None` → `5`
+  - `professions[5].name`: `None` → `Начальник участка (в сельском хозяйстве)`
+  - `professions[5].ork_level`: `None` → `7`
+  - `categories.official.oked[0]`: `None` → `A`
+  - `categories.official.oked[1]`: `None` → `01420`
+  - `categories.official.government_body`: `None` → `Министерство сельского хозяйства Республики Казахстан`
+  - `categories.official.ork_levels[0]`: `None` → `4`
+  - `categories.official.ork_levels[1]`: `None` → `5`
+  - `categories.official.ork_levels[2]`: `None` → `7`
+  - `categories.official.ork_levels[3]`: `None` → `8`
+  - `categories.official.year`: `None` → `2026`
+  - `categories.official.version`: `None` → `2`
+  - `categories.official.lifecycle_state`: `None` → `ACTIVE`
+  - `source.registry_url` изменено
+  - `source.page_url`: `None` → `https://career.enbek.kz/ru/api/professionalstandart/1699`
+  - `source.pdf_url`: `None` → `https://career.enbek.kz/ru/api/professionalstandart/1699/download`
+  - `hashes.metadata_sha256`: `None` → `45960085fa70b8323e3c47245e552c4bc3ce16a0cd873997c8eaa3edc6067976`
+  - `hashes.pdf_sha256`: `None` → `6a0827e8ff08ef7bd7f8431d08fff407a89b932396be16b23e6d8902fb825946`
+  - `hashes.normalized_sha256`: `None` → `4853222a1a72f7ed016f2def5dfc5a3d20a475004947e23c2624a2616afcfc81`
+  - `timestamps.first_seen_at`: `None` → `2026-12-15T04:23:00Z`
+  - `timestamps.last_seen_at`: `None` → `2026-12-15T04:23:00Z`
+  - `timestamps.last_changed_at`: `None` → `2026-12-15T04:23:00Z`
+- **`NEW`** [A01132064](docs/standards/1664.md) — 
+  - `schema_version`: `None` → `1`
+  - `enbek_id`: `None` → `1664`
+  - `code`: `None` → `A01132064`
+  - `title`: `None` → `Производство тепличных овощей и ягод`
+  - `government_body`: `None` → `Министерство сельского хозяйства Республики Казахстан`
+  - `description`: `None` → `Профессиональный стандарт «Производство тепличных овощей и ягод» разработан в соответствии со статьей 5 Закона Республики Казахстан «О профессиональных квалификациях». 
+Профессиональный стандарт предназначен для определения уровней квалификаций, необходимых для осуществления работниками определенного вида профессиональной деятельности, в том числе выполнения определённых трудовых функций, а также для применения при разработке образовательных программ организаций высшего, послевузовского, технического и профессионального образования.`
+  - `version`: `None` → `2`
+  - `year`: `None` → `2026`
+  - `revision_date`: `None` → `2029-10-26`
+  - `oked.section_code`: `None` → `A`
+  - `oked.section_name`: `None` → `Сельское, лесное и рыбное хозяйство`
+  - `oked.division_code` изменено
+  - `oked.division_name` изменено
+  - `oked.group_code` изменено
+  - `oked.group_name` изменено
+  - `oked.class_code` изменено
+  - `oked.class_name` изменено
+  - `oked.subclass_code`: `None` → `01132`
+  - `oked.subclass_name`: `None` → `Выращивание овощей, их семян и рассады`
+  - `professions[0].name`: `None` → `Оператор оборудования закрытого грунта`
+  - `professions[0].ork_level`: `None` → `3`
+  - `professions[1].name`: `None` → `Рабочий по защите растений`
+  - `professions[1].ork_level`: `None` → `4`
+  - `professions[2].name`: `None` → `Агроном отделения (бригады, сельскохозяйственного участка, фермы, цеха) (средней квалификации)`
+  - `professions[2].ork_level`: `None` → `5`
+  - `professions[3].name`: `None` → `Агроном`
+  - `professions[3].ork_level`: `None` → `6`
+  - `professions[4].name`: `None` → `Квалифицированный рабочий по выращиванию овощей в открытом и закрытом грунте`
+  - `professions[4].ork_level`: `None` → `4`
+  - `professions[5].name`: `None` → `Работник гидропонного предприятия`
+  - `professions[5].ork_level`: `None` → `4`
+  - `professions[6].name`: `None` → `Агрохимик (средней квалификации)`
+  - `professions[6].ork_level`: `None` → `5`
+  - `professions[7].name`: `None` → `Главный агроном`
+  - `professions[7].ork_level`: `None` → `8`
+  - `categories.official.oked[0]`: `None` → `A`
+  - `categories.official.oked[1]`: `None` → `01132`
+  - `categories.official.government_body`: `None` → `Министерство сельского хозяйства Республики Казахстан`
+  - `categories.official.ork_levels[0]`: `None` → `3`
+  - `categories.official.ork_levels[1]`: `None` → `4`
+  - `categories.official.ork_levels[2]`: `None` → `5`
+  - `categories.official.ork_levels[3]`: `None` → `6`
+  - `categories.official.ork_levels[4]`: `None` → `8`
+  - `categories.official.year`: `None` → `2026`
+  - `categories.official.version`: `None` → `2`
+  - `categories.official.lifecycle_state`: `None` → `ACTIVE`
+  - `source.registry_url` изменено
+  - `source.page_url`: `None` → `https://career.enbek.kz/ru/api/professionalstandart/1664`
+  - `source.pdf_url`: `None` → `https://career.enbek.kz/ru/api/professionalstandart/1664/download`
+  - `hashes.metadata_sha256`: `None` → `ed8beaf0f61b48e9b755456cca5422112ea5591d0847cfa8d82b1a420faf588e`
+  - `hashes.pdf_sha256`: `None` → `42c8ff976c0819bb5bf556e2daebaf56688dd5acd7697dc00abd161cdd92154d`
+  - `hashes.normalized_sha256`: `None` → `3e0268d26b5ced44c62ab2cafc3735cb3b3172a0a81b24dfaae43298386592d9`
+  - `timestamps.first_seen_at`: `None` → `2026-12-15T04:23:00Z`
+  - `timestamps.last_seen_at`: `None` → `2026-12-15T04:23:00Z`
+  - `timestamps.last_changed_at`: `None` → `2026-12-15T04:23:00Z`
+- **`NEW`** [A01210065](docs/standards/1667.md) — 
+  - `schema_version`: `None` → `1`
+  - `enbek_id`: `None` → `1667`
+  - `code`: `None` → `A01210065`
+  - `title`: `None` → `Виноградарство`
+  - `government_body`: `None` → `Министерство сельского хозяйства Республики Казахстан`
+  - `description`: `None` → `Профессиональный стандарт «Виноградарство» разработан в соответствии со статьей 5 Закона Республики Казахстан «О профессиональных квалификациях». 
+Профессиональный стандарт предназначен для определения уровней квалификаций, необходимых для осуществления работниками определенного вида профессиональной деятельности, в том числе выполнения определённых трудовых функций, а также для применения при разработке образовательных программ организаций высшего, послевузовского, технического и профессионального образования.`
+  - `version`: `None` → `2`
+  - `year`: `None` → `2026`
+  - `revision_date`: `None` → `2029-10-26`
+  - `oked.section_code`: `None` → `A`
+  - `oked.section_name`: `None` → `Сельское, лесное и рыбное хозяйство`
+  - `oked.division_code` изменено
+  - `oked.division_name` изменено
+  - `oked.group_code` изменено
+  - `oked.group_name` изменено
+  - `oked.class_code` изменено
+  - `oked.class_name` изменено
+  - `oked.subclass_code`: `None` → `01210`
+  - `oked.subclass_name`: `None` → `Выращивание винограда`
+  - `professions[0].name`: `None` → `Плодопитомниковод`
+  - `professions[0].ork_level`: `None` → `4`
+  - `professions[1].name`: `None` → `Виноградарь-винодел`
+  - `professions[1].ork_level`: `None` → `4`
+  - `professions[2].name`: `None` → `Техник по сельскохозяйственной технике`
+  - `professions[2].ork_level`: `None` → `5`
+  - `professions[3].name`: `None` → `Виноградарь`
+  - `professions[3].ork_level`: `None` → `4`
+  - `professions[4].name`: `None` → `Агроном-виноградарь`
+  - `professions[4].ork_level`: `None` → `6`
+  - `categories.official.oked[0]`: `None` → `A`
+  - `categories.official.oked[1]`: `None` → `01210`
+  - `categories.official.government_body`: `None` → `Министерство сельского хозяйства Республики Казахстан`
+  - `categories.official.ork_levels[0]`: `None` → `4`
+  - `categories.official.ork_levels[1]`: `None` → `5`
+  - `categories.official.ork_levels[2]`: `None` → `6`
+  - `categories.official.year`: `None` → `2026`
+  - `categories.official.version`: `None` → `2`
+  - `categories.official.lifecycle_state`: `None` → `ACTIVE`
+  - `source.registry_url` изменено
+  - `source.page_url`: `None` → `https://career.enbek.kz/ru/api/professionalstandart/1667`
+  - `source.pdf_url`: `None` → `https://career.enbek.kz/ru/api/professionalstandart/1667/download`
+  - `hashes.metadata_sha256`: `None` → `b19a9c5b6c3bfa993d5ea79055f892d9256f423d4a5a8fdd06b81b497a4c4152`
+  - `hashes.pdf_sha256`: `None` → `bca44ac4874d166460f9ab640c2fd4eaf972670631d237d5021130a03b4e811b`
+  - `hashes.normalized_sha256`: `None` → `4a2b57546848892841008bd1be96412ca3512c100aa5e0228f1a092867439b59`
+  - `timestamps.first_seen_at`: `None` → `2026-12-15T04:23:00Z`
+  - `timestamps.last_seen_at`: `None` → `2026-12-15T04:23:00Z`
+  - `timestamps.last_changed_at`: `None` → `2026-12-15T04:23:00Z`
+- **`NEW`** [A01111066](docs/standards/1668.md) — 
+  - `schema_version`: `None` → `1`
+  - `enbek_id`: `None` → `1668`
+  - `code`: `None` → `A01111066`
+  - `title`: `None` → `Выращивание бобовых и масличных культур`
+  - `government_body`: `None` → `Министерство сельского хозяйства Республики Казахстан`
+  - `description`: `None` → `Профессиональный стандарт «Выращивание бобовых и масличных культур» разработан в соответствии со статьей 5 Закона Республики Казахстан «О профессиональных квалификациях». 
+Профессиональный стандарт предназначен для определения уровней квалификаций, необходимых для осуществления работниками определенного вида профессиональной деятельности, в том числе выполнения определённых трудовых функций, а также для применения при разработке образовательных программ организаций высшего, послевузовского, технического и профессионального образования.`
+  - `version`: `None` → `2`
+  - `year`: `None` → `2026`
+  - `revision_date`: `None` → `2029-10-26`
+  - `oked.section_code`: `None` → `A`
+  - `oked.section_name`: `None` → `Сельское, лесное и рыбное хозяйство`
+  - `oked.division_code` изменено
+  - `oked.division_name` изменено
+  - `oked.group_code` изменено
+  - `oked.group_name` изменено
+  - `oked.class_code` изменено
+  - `oked.class_name` изменено
+  - `oked.subclass_code`: `None` → `01111`
+  - `oked.subclass_name`: `None` → `Выращивание зерновых и зернобобовых культур, включая семеноводство`
+  - `professions[0].name`: `None` → `Оператор линии протравливания семян`
+  - `professions[0].ork_level`: `None` → `3`
+  - `professions[1].name`: `None` → `Фермер специализирующийся на выращивании различных сельскохозяйственных культур`
+  - `professions[1].ork_level`: `None` → `4`
+  - `professions[2].name`: `None` → `Полевод`
+  - `professions[2].ork_level`: `None` → `4`
+  - `professions[3].name`: `None` → `Рабочий по выращиванию и использованию пестицидов`
+  - `professions[3].ork_level`: `None` → `4`
+  - `professions[4].name`: `None` → `Главный агроном`
+  - `professions[4].ork_level`: `None` → `8`
+  - `professions[5].name`: `None` → `Агрохимик`
+  - `professions[5].ork_level`: `None` → `6`
+  - `professions[6].name`: `None` → `Почвовед (средней квалификации)`
+  - `professions[6].ork_level`: `None` → `5`
+  - `categories.official.oked[0]`: `None` → `A`
+  - `categories.official.oked[1]`: `None` → `01111`
+  - `categories.official.government_body`: `None` → `Министерство сельского хозяйства Республики Казахстан`
+  - `categories.official.ork_levels[0]`: `None` → `3`
+  - `categories.official.ork_levels[1]`: `None` → `4`
+  - `categories.official.ork_levels[2]`: `None` → `5`
+  - `categories.official.ork_levels[3]`: `None` → `6`
+  - `categories.official.ork_levels[4]`: `None` → `8`
+  - `categories.official.year`: `None` → `2026`
+  - `categories.official.version`: `None` → `2`
+  - `categories.official.lifecycle_state`: `None` → `ACTIVE`
+  - `source.registry_url` изменено
+  - `source.page_url`: `None` → `https://career.enbek.kz/ru/api/professionalstandart/1668`
+  - `source.pdf_url`: `None` → `https://career.enbek.kz/ru/api/professionalstandart/1668/download`
+  - `hashes.metadata_sha256`: `None` → `5a33b47b4e1f1fccd6c96d16e74527fe5280bb100caf5f0f45c2f605df177b97`
+  - `hashes.pdf_sha256`: `None` → `a92a0d2da6ebfa52fecf774e83ce47947dc07cf0d2197b46b09eaa6aa01bd421`
+  - `hashes.normalized_sha256`: `None` → `1de9460ab356ad8e3d937d4810cd756857133a880fce70cc2e1037d57b62264b`
+  - `timestamps.first_seen_at`: `None` → `2026-12-15T04:23:00Z`
+  - `timestamps.last_seen_at`: `None` → `2026-12-15T04:23:00Z`
+  - `timestamps.last_changed_at`: `None` → `2026-12-15T04:23:00Z`
+- **`NEW`** [A01131062](docs/standards/1700.md) — 
+  - `schema_version`: `None` → `1`
+  - `enbek_id`: `None` → `1700`
+  - `code`: `None` → `A01131062`
+  - `title`: `None` → `Выращивание овощей и картофеля`
+  - `government_body`: `None` → `Министерство сельского хозяйства Республики Казахстан`
+  - `description`: `None` → `Профессиональный стандарт «Выращивание овощей и картофеля» разработан в соответствии со статьей 5 Закона Республики Казахстан «О профессиональных квалификациях». 
+Профессиональный стандарт предназначен для определения уровней квалификаций, необходимых для осуществления работниками определенного вида профессиональной деятельности, в том числе выполнения определённых трудовых функций, а также для применения при разработке образовательных программ организаций высшего, послевузовского, технического и профессионального образования.`
+  - `version`: `None` → `2`
+  - `year`: `None` → `2026`
+  - `revision_date`: `None` → `2029-12-13`
+  - `oked.section_code`: `None` → `A`
+  - `oked.section_name`: `None` → `Сельское, лесное и рыбное хозяйство`
+  - `oked.division_code` изменено
+  - `oked.division_name` изменено
+  - `oked.group_code` изменено
+  - `oked.group_name` изменено
+  - `oked.class_code` изменено
+  - `oked.class_name` изменено
+  - `oked.subclass_code`: `None` → `01131`
+  - `oked.subclass_name`: `None` → `Выращивание картофеля и посадочного материала`
+  - `professions[0].name`: `None` → `Квалифицированный рабочий по выращиванию овощей в открытом и закрытом грунте`
+  - `professions[0].ork_level`: `None` → `4`
+  - `professions[1].name`: `None` → `Техник по сельскохозяйственной технике`
+  - `professions[1].ork_level`: `None` → `5`
+  - `professions[2].name`: `None` → `Семеновод`
+  - `professions[2].ork_level`: `None` → `4`
+  - `professions[3].name`: `None` → `Агроном`
+  - `professions[3].ork_level`: `None` → `6`
+  - `professions[4].name`: `None` → `Главный агроном`
+  - `professions[4].ork_level`: `None` → `8`
+  - `professions[5].name`: `None` → `Агроном-почвовед`
+  - `professions[5].ork_level`: `None` → `6`
+  - `professions[6].name`: `None` → `Техник-плодоовощевод`
+  - `professions[6].ork_level`: `None` → `5`
+  - `categories.official.oked[0]`: `None` → `A`
+  - `categories.official.oked[1]`: `None` → `01131`
+  - `categories.official.government_body`: `None` → `Министерство сельского хозяйства Республики Казахстан`
+  - `categories.official.ork_levels[0]`: `None` → `4`
+  - `categories.official.ork_levels[1]`: `None` → `5`
+  - `categories.official.ork_levels[2]`: `None` → `6`
+  - `categories.official.ork_levels[3]`: `None` → `8`
+  - `categories.official.year`: `None` → `2026`
+  - `categories.official.version`: `None` → `2`
+  - `categories.official.lifecycle_state`: `None` → `ACTIVE`
+  - `source.registry_url` изменено
+  - `source.page_url`: `None` → `https://career.enbek.kz/ru/api/professionalstandart/1700`
+  - `source.pdf_url`: `None` → `https://career.enbek.kz/ru/api/professionalstandart/1700/download`
+  - `hashes.metadata_sha256`: `None` → `4a4b89bce66bb2affe5f6075fe11b1be839e0fd602eea78124869e51a0084603`
+  - `hashes.pdf_sha256`: `None` → `05f695d80e52b3fe77be97e1f0d536747bc2065ff8ed2507d7169e8894247d49`
+  - `hashes.normalized_sha256`: `None` → `2637a76c39dbdc73a1e606d78757d491fec0253df1dacc2ded033439e6d049da`
+  - `timestamps.first_seen_at`: `None` → `2026-12-15T04:23:00Z`
+  - `timestamps.last_seen_at`: `None` → `2026-12-15T04:23:00Z`
+  - `timestamps.last_changed_at`: `None` → `2026-12-15T04:23:00Z`
+- **`NEW`** [H52104158](docs/standards/1711.md) — 
+  - `schema_version`: `None` → `1`
+  - `enbek_id`: `None` → `1711`
+  - `code`: `None` → `H52104158`
+  - `title`: `None` → `Прием, хранение и отпуск газа`
+  - `government_body`: `None` → `Министерство энергетики Республики Казахстан`
+  - `description`: `None` → `Профессиональный стандарт «Прием, хранение и отпуск газа» применяется в газовой промышленности для обеспечения безопасного и эффективного управления процессами приема, хранения и отпуска газа. Экономическая деятельность включает инвестиции в инфраструктуру, обеспечение непрерывной работы системы, оптимизацию процессов и обслуживание клиентов.`
+  - `version`: `None` → `2`
+  - `year`: `None` → `2026`
+  - `revision_date`: `None` → `2029-12-31`
+  - `oked.section_code`: `None` → `H`
+  - `oked.section_name`: `None` → `Транспорт и складирование`
+  - `oked.division_code` изменено
+  - `oked.division_name` изменено
+  - `oked.group_code` изменено
+  - `oked.group_name` изменено
+  - `oked.class_code` изменено
+  - `oked.class_name` изменено
+  - `oked.subclass_code`: `None` → `52104`
+  - `oked.subclass_name`: `None` → `Хранение нефти`
+  - `professions[0].name`: `None` → `Инженер по эксплуатации оборудования подземных хранилищ газа`
+  - `professions[0].ork_level`: `None` → `6`
+  - `professions[1].name`: `None` → `Начальник оперативно-производственной службы`
+  - `professions[1].ork_level`: `None` → `6`
+  - `professions[2].name`: `None` → `Начальник подземного хранилища газа`
+  - `professions[2].ork_level`: `None` → `6`
+  - `categories.official.oked[0]`: `None` → `H`
+  - `categories.official.oked[1]`: `None` → `52104`
+  - `categories.official.government_body`: `None` → `Министерство энергетики Республики Казахстан`
+  - `categories.official.ork_levels[0]`: `None` → `6`
+  - `categories.official.year`: `None` → `2026`
+  - `categories.official.version`: `None` → `2`
+  - `categories.official.lifecycle_state`: `None` → `ACTIVE`
+  - `source.registry_url` изменено
+  - `source.page_url`: `None` → `https://career.enbek.kz/ru/api/professionalstandart/1711`
+  - `source.pdf_url`: `None` → `https://career.enbek.kz/ru/api/professionalstandart/1711/download`
+  - `hashes.metadata_sha256`: `None` → `2d65119ef46b2f07a29e69f7f385a7a6fd3deb67fec215686e73d0363a7ca3b1`
+  - `hashes.pdf_sha256`: `None` → `6e084b717964785a34e17166676170a07c0f7727c3b52c17191c4fba733beaee`
+  - `hashes.normalized_sha256`: `None` → `61bcd3da6a7cbb3b0b900fc1d88ac49c779582ea331fbaf393d8f41fd60ce43d`
+  - `timestamps.first_seen_at`: `None` → `2026-12-15T04:23:00Z`
+  - `timestamps.last_seen_at`: `None` → `2026-12-15T04:23:00Z`
+  - `timestamps.last_changed_at`: `None` → `2026-12-15T04:23:00Z`
+- **`NEW`** [M72199119](docs/standards/1842.md) — 
+  - `schema_version`: `None` → `1`
+  - `enbek_id`: `None` → `1842`
+  - `code`: `None` → `M72199119`
+  - `title`: `None` → `Геомеханические исследования и мониторинг`
+  - `government_body`: `None` → `Министерство промышленности и строительства Республики Казахстан`
+  - `description`: `None` → `Профессиональный стандарт «Геомеханические исследования и мониторинг» разработан в соответствии со статьей 5 Закона Республики Казахстан «О профессиональных квалификациях». Профессиональный стандарт предназначен для определения уровней квалификаций, необходимых для осуществления работниками определенного вида профессиональной деятельности, в том числе выполнения определенных трудовых функций, а также при разработке образовательных программ организаций высшего, послевузовского, технического и профессионального образования.`
+  - `version`: `None` → `1`
+  - `year`: `None` → `2026`
+  - `revision_date`: `None` → `2029-12-30`
+  - `oked.section_code`: `None` → `M`
+  - `oked.section_name`: `None` → `Профессиональная, научная и техническая деятельность`
+  - `oked.division_code` изменено
+  - `oked.division_name` изменено
+  - `oked.group_code` изменено
+  - `oked.group_name` изменено
+  - `oked.class_code` изменено
+  - `oked.class_name` изменено
+  - `oked.subclass_code`: `None` → `72199`
+  - `oked.subclass_name`: `None` → `Прочие исследования и разработки в области естественных и технических наук`
+  - `professions[0].name`: `None` → `Инженер-геомеханик`
+  - `professions[0].ork_level`: `None` → `6`
+  - `professions[1].name`: `None` → `Техник-геомеханик`
+  - `professions[1].ork_level`: `None` → `4`
+  - `categories.official.oked[0]`: `None` → `M`
+  - `categories.official.oked[1]`: `None` → `72199`
+  - `categories.official.government_body`: `None` → `Министерство промышленности и строительства Республики Казахстан`
+  - `categories.official.ork_levels[0]`: `None` → `4`
+  - `categories.official.ork_levels[1]`: `None` → `6`
+  - `categories.official.year`: `None` → `2026`
+  - `categories.official.version`: `None` → `1`
+  - `categories.official.lifecycle_state`: `None` → `ACTIVE`
+  - `source.registry_url` изменено
+  - `source.page_url`: `None` → `https://career.enbek.kz/ru/api/professionalstandart/1842`
+  - `source.pdf_url`: `None` → `https://career.enbek.kz/ru/api/professionalstandart/1842/download`
+  - `hashes.metadata_sha256`: `None` → `cfcd0acae1188e1def30a60bff012c5eb4563f5a21c8c096de855e6ac51d13d2`
+  - `hashes.pdf_sha256`: `None` → `ac1a37b59333657cb6ebc24a9e82b5439cb1020f5386f447ce0fc1834a100836`
+  - `hashes.normalized_sha256`: `None` → `9d1a22be397951fbf310de22f0385555bd051d6d2ecff12c46a3497c47606387`
+  - `timestamps.first_seen_at`: `None` → `2026-12-15T04:23:00Z`
+  - `timestamps.last_seen_at`: `None` → `2026-12-15T04:23:00Z`
+  - `timestamps.last_changed_at`: `None` → `2026-12-15T04:23:00Z`
+- **`NEW`** [M71122121](docs/standards/2007.md) — 
+  - `schema_version`: `None` → `1`
+  - `enbek_id`: `None` → `2007`
+  - `code`: `None` → `M71122121`
+  - `title`: `None` → `Геохимические методы исследования`
+  - `government_body`: `None` → `Министерство промышленности и строительства Республики Казахстан`
+  - `description`: `None` → `Профессиональный стандарт «Методы геохимических исследований» разработан в соответствии со статьей 5 Закона Республики Казахстан «О профессиональных квалификациях» и устанавливает единые требования к содержанию профессиональной деятельности, знаниям, навыкам и компетенциям специалистов, проводящих геохимические исследования в области геологической разведки, добычи полезных ископаемых и научно-исследовательских работ. Профессиональный стандарт применяется при формировании квалификационных требований для работников, при оценке и признании профессиональных квалификаций, при разработке и обновлении образовательных программ, при организации профессиональной подготовки и повышения квалификации специалистов, а также при планировании, организации, проведении и контроле геохимических работ.`
+  - `version`: `None` → `1`
+  - `year`: `None` → `2026`
+  - `revision_date` изменено
+  - `oked.section_code`: `None` → `M`
+  - `oked.section_name`: `None` → `Профессиональная, научная и техническая деятельность`
+  - `oked.division_code` изменено
+  - `oked.division_name` изменено
+  - `oked.group_code` изменено
+  - `oked.group_name` изменено
+  - `oked.class_code` изменено
+  - `oked.class_name` изменено
+  - `oked.subclass_code`: `None` → `71122`
+  - `oked.subclass_name`: `None` → `Деятельность по проведению геологической разведки и изысканий (без научных исследований и разработок)`
+  - `professions[0].name`: `None` → `Геохимик`
+  - `professions[0].ork_level`: `None` → `6`
+  - `professions[1].name`: `None` → `Главный геохимик`
+  - `professions[1].ork_level`: `None` → `7`
+  - `categories.official.oked[0]`: `None` → `M`
+  - `categories.official.oked[1]`: `None` → `71122`
+  - `categories.official.government_body`: `None` → `Министерство промышленности и строительства Республики Казахстан`
+  - `categories.official.ork_levels[0]`: `None` → `6`
+  - `categories.official.ork_levels[1]`: `None` → `7`
+  - `categories.official.year`: `None` → `2026`
+  - `categories.official.version`: `None` → `1`
+  - `categories.official.lifecycle_state`: `None` → `ACTIVE`
+  - `source.registry_url` изменено
+  - `source.page_url`: `None` → `https://career.enbek.kz/ru/api/professionalstandart/2007`
+  - `source.pdf_url`: `None` → `https://career.enbek.kz/ru/api/professionalstandart/2007/download`
+  - `hashes.metadata_sha256`: `None` → `a68bbfb0f5f2b7da2800447c8b19b8cf188d493a6c51f8388a2349d0cede4ea4`
+  - `hashes.pdf_sha256`: `None` → `ba576bd09064853114360ea6142689eac14a617e842555cbf8d41e653524588d`
+  - `hashes.normalized_sha256`: `None` → `3d0178e1eeaca96b9c303f8a6886b811396f6ec307323cdc60250d235e56f81b`
+  - `timestamps.first_seen_at`: `None` → `2026-12-15T04:23:00Z`
+  - `timestamps.last_seen_at`: `None` → `2026-12-15T04:23:00Z`
+  - `timestamps.last_changed_at`: `None` → `2026-12-15T04:23:00Z`
+- **`NEW`** [M74909118](docs/standards/1811.md) — 
+  - `schema_version`: `None` → `1`
+  - `enbek_id`: `None` → `1811`
+  - `code`: `None` → `M74909118`
+  - `title`: `None` → `Профессиональный стандарт психолога`
+  - `government_body`: `None` → `Министерство труда и социальной защиты населения Республики Казахстан`
+  - `description`: `None` → `Область применения профессионального стандарта: данный профессиональный стандарт разработан в соответствии со статьей 14 Закона Республики Казахстан «О психологической службе» и применяется для:
+
+установления единых требований к содержанию и уровням профессиональной подготовки психологов, определяющих направления психологической службы и области ее применения, а также описания компетенций, необходимых для применения методов психологической помощи;
+
+установления требований к квалификации психолога, оценки их соответствия квалификации, компетенциям и профессиональной подготовке;
+
+разработки образовательных программ по подготовке и повышению квалификации психологов;
+
+подтверждения квалификации и сертификации психологов в сфере психологической службы;
+
+формирования требований к обучению и супервизии психологов, осуществляющих психологическую службу в организациях образования, здравоохранения, социальной защиты, а также в порядке частной психологической практики.
+
+Данный профессиональный стандарт не применяется к отношениям в сфере оказания специализированной медицинской помощи, регулируемым законодательством Республики Казахстан в области здравоохранения, и к психологической помощи, регулируемой Законом Республики Казахстан «О профилактике правонарушений».`
+  - `version`: `None` → `1`
+  - `year`: `None` → `2026`
+  - `revision_date` изменено
+  - `oked.section_code`: `None` → `M`
+  - `oked.section_name`: `None` → `Профессиональная, научная и техническая деятельность`
+  - `oked.division_code` изменено
+  - `oked.division_name` изменено
+  - `oked.group_code` изменено
+  - `oked.group_name` изменено
+  - `oked.class_code` изменено
+  - `oked.class_name` изменено
+  - `oked.subclass_code`: `None` → `74909`
+  - `oked.subclass_name`: `None` → `Иная профессиональная, научная и техническая деятельность, не включенная в другие группировки`
+  - `professions[0].name`: `None` → `Психолог с частной практикой`
+  - `professions[0].ork_level`: `None` → `6`
+  - `professions[1].name`: `None` → `Спортивный психолог`
+  - `professions[1].ork_level`: `None` → `6`
+  - `professions[2].name`: `None` → `Психолог по специальности «Специальная психопедагогика»`
+  - `professions[2].ork_level`: `None` → `6`
+  - `professions[3].name`: `None` → `Детский психолог`
+  - `professions[3].ork_level`: `None` → `6`
+  - `categories.official.oked[0]`: `None` → `M`
+  - `categories.official.oked[1]`: `None` → `74909`
+  - `categories.official.government_body`: `None` → `Министерство труда и социальной защиты населения Республики Казахстан`
+  - `categories.official.ork_levels[0]`: `None` → `6`
+  - `categories.official.year`: `None` → `2026`
+  - `categories.official.version`: `None` → `1`
+  - `categories.official.lifecycle_state`: `None` → `ACTIVE`
+  - `source.registry_url` изменено
+  - `source.page_url`: `None` → `https://career.enbek.kz/ru/api/professionalstandart/1811`
+  - `source.pdf_url`: `None` → `https://career.enbek.kz/ru/api/professionalstandart/1811/download`
+  - `hashes.metadata_sha256`: `None` → `442d4e54af689711e77c68e4b1d6a0098be4cb65716d866d03711492330af120`
+  - `hashes.pdf_sha256`: `None` → `f63bb5f714d5d87d88fdc5f6c4de39939c0dc027e973c773200806b999fac0e3`
+  - `hashes.normalized_sha256`: `None` → `b3d8c1751f4d67e57fbebe73360284fd8aa374c191614b369aba694ee30753e9`
+  - `timestamps.first_seen_at`: `None` → `2026-12-15T04:23:00Z`
+  - `timestamps.last_seen_at`: `None` → `2026-12-15T04:23:00Z`
+  - `timestamps.last_changed_at`: `None` → `2026-12-15T04:23:00Z`
+- **`NEW`** [D35220072](docs/standards/1725.md) — 
+  - `schema_version`: `None` → `1`
+  - `enbek_id`: `None` → `1725`
+  - `code`: `None` → `D35220072`
+  - `title`: `None` → `Эксплуатация и ремонт распределительного газопровода`
+  - `government_body`: `None` → `Министерство энергетики Республики Казахстан`
+  - `description`: `None` → `Профессиональный стандарт "Эксплуатация и ремонт распределительного газопровода" (далее — профессиональный стандарт) разработан в соответствии с пунктом 5 статьи 5 Закона Республики Казахстан "О профессиональных квалификациях". Стандарт предназначен для структурирования основных профессий, связанных с обеспечением надежной и безопасной работы распределительного газопровода. В нем описаны характеристики выполняемых работ и основные трудовые функции работников, что позволяет определить требования к уровню квалификации и компетентности, а также условия и качество труда. Настоящий профессиональный стандарт служит основой для создания образовательных программ, включая обучение персонала предприятий, а также для сертификации работников и выпускников образовательных учреждений.`
+  - `version`: `None` → `3`
+  - `year`: `None` → `2026`
+  - `revision_date`: `None` → `2028-12-31`
+  - `oked.section_code`: `None` → `D`
+  - `oked.section_name`: `None` → `Снабжение электроэнергией, газом, паром, горячей водой и  кондиционированным воздухом`
+  - `oked.division_code` изменено
+  - `oked.division_name` изменено
+  - `oked.group_code` изменено
+  - `oked.group_name` изменено
+  - `oked.class_code` изменено
+  - `oked.class_name` изменено
+  - `oked.subclass_code`: `None` → `35220`
+  - `oked.subclass_name`: `None` → `Распределение газообразного топлива по трубопроводам`
+  - `professions[0].name`: `None` → `Слесарь по эксплуатации и ремонту газового оборудования`
+  - `professions[0].ork_level`: `None` → `3`
+  - `professions[1].name`: `None` → `Обходчик линейный`
+  - `professions[1].ork_level`: `None` → `2`
+  - `professions[2].name`: `None` → `Слесарь по эксплуатации и ремонту подземных газопроводов`
+  - `professions[2].ork_level`: `None` → `2`
+  - `professions[3].name`: `None` → `Слесарь по эксплуатации и ремонту газового оборудования`
+  - `professions[3].ork_level`: `None` → `2`
+  - `professions[4].name`: `None` → `Техник по эксплуатации оборудования газовых объектов`
+  - `professions[4].ork_level`: `None` → `4`
+  - `professions[5].name`: `None` → `Слесарь аварийно-восстановительных работ`
+  - `professions[5].ork_level`: `None` → `3`
+  - `professions[6].name`: `None` → `Инженер по эксплуатации оборудования газовых объектов`
+  - `professions[6].ork_level`: `None` → `6`
+  - `professions[7].name`: `None` → `Директор газового хозяйства`
+  - `professions[7].ork_level`: `None` → `7`
+  - `professions[8].name`: `None` → `Мастер по ремонту и обслуживанию газового оборудования`
+  - `professions[8].ork_level`: `None` → `5`
+  - `professions[9].name`: `None` → `Начальник газовой службы (участка)`
+  - `professions[9].ork_level`: `None` → `6`
+  - `professions[10].name`: `None` → `Слесарь по эксплуатации и ремонту подземных газопроводов`
+  - `professions[10].ork_level`: `None` → `3`
+  - `professions[11].name`: `None` → `Диспетчер Аварийно-диспетчерской службы (АДС)`
+  - `professions[11].ork_level`: `None` → `4`
+  - `categories.official.oked[0]`: `None` → `D`
+  - `categories.official.oked[1]`: `None` → `35220`
+  - `categories.official.government_body`: `None` → `Министерство энергетики Республики Казахстан`
+  - `categories.official.ork_levels[0]`: `None` → `2`
+  - `categories.official.ork_levels[1]`: `None` → `3`
+  - `categories.official.ork_levels[2]`: `None` → `4`
+  - `categories.official.ork_levels[3]`: `None` → `5`
+  - `categories.official.ork_levels[4]`: `None` → `6`
+  - `categories.official.ork_levels[5]`: `None` → `7`
+  - `categories.official.year`: `None` → `2026`
+  - `categories.official.version`: `None` → `3`
+  - `categories.official.lifecycle_state`: `None` → `ACTIVE`
+  - `source.registry_url` изменено
+  - `source.page_url`: `None` → `https://career.enbek.kz/ru/api/professionalstandart/1725`
+  - `source.pdf_url`: `None` → `https://career.enbek.kz/ru/api/professionalstandart/1725/download`
+  - `hashes.metadata_sha256`: `None` → `9f729acb912da11ea789e4d44b254963e68c5340b120dfcab03681f7f72604ab`
+  - `hashes.pdf_sha256`: `None` → `be371c18fadaf18e5a47163d63c2f200f2ee006aadbfe4a0d3698e4b0ed96721`
+  - `hashes.normalized_sha256`: `None` → `8885f45eca46e112ad1cc0292668714d0f1d0319d6a625a9c843d30ad7aa81f9`
+  - `timestamps.first_seen_at`: `None` → `2026-12-15T04:23:00Z`
+  - `timestamps.last_seen_at`: `None` → `2026-12-15T04:23:00Z`
+  - `timestamps.last_changed_at`: `None` → `2026-12-15T04:23:00Z`
+- **`NEW`** [H49500161](docs/standards/1713.md) — 
+  - `schema_version`: `None` → `1`
+  - `enbek_id`: `None` → `1713`
+  - `code`: `None` → `H49500161`
+  - `title`: `None` → `Эксплуатация и ремонт линейной части магистрального газопровода`
+  - `government_body`: `None` → `Министерство энергетики Республики Казахстан`
+  - `description`: `None` → `Профессиональный стандарт "Эксплуатация и ремонт линейной части магистрального газопровода" разработан в соответствии с пунктом 5 статьи 5 Закона Республики Казахстан "О профессиональных квалификациях", для определения требования к специалистам, работающим в сфере трубопроводного транспорта. Специалисты, соответствующие этому стандарту, занимаются обслуживанием, ремонтом и эксплуатацией линейных участков магистральных газопроводов, что включает в себя мониторинг, диагностику, профилактические и аварийные ремонтные работы. Экономическая деятельность, связанная с этим ПС, охватывает инженерные услуги, техническое обслуживание, закупку оборудования и материалов, а также обеспечение безопасности и надежности работы газопроводов.`
+  - `version`: `None` → `2`
+  - `year`: `None` → `2026`
+  - `revision_date`: `None` → `2029-12-31`
+  - `oked.section_code`: `None` → `H`
+  - `oked.section_name`: `None` → `Транспорт и складирование`
+  - `oked.division_code` изменено
+  - `oked.division_name` изменено
+  - `oked.group_code` изменено
+  - `oked.group_name` изменено
+  - `oked.class_code` изменено
+  - `oked.class_name` изменено
+  - `oked.subclass_code`: `None` → `49500`
+  - `oked.subclass_name`: `None` → `Деятельность трубопроводного транспорта`
+  - `professions[0].name`: `None` → `Мастер участка по эксплуатации магистрального трубопровода`
+  - `professions[0].ork_level`: `None` → `5`
+  - `professions[1].name`: `None` → `Техник по эксплуатации нефтегазопроводов`
+  - `professions[1].ork_level`: `None` → `4`
+  - `professions[2].name`: `None` → `Оператор магистрального трубопровода`
+  - `professions[2].ork_level`: `None` → `3`
+  - `professions[3].name`: `None` → `Оператор магистральных газопроводов`
+  - `professions[3].ork_level`: `None` → `3`
+  - `professions[4].name`: `None` → `Начальник линейно-эксплуатационной службы`
+  - `professions[4].ork_level`: `None` → `6`
+  - `professions[5].name`: `None` → `Мастер службы (в электроснабжении, подачи газа, пара и воздушного кондиционирования)`
+  - `professions[5].ork_level`: `None` → `5`
+  - `professions[6].name`: `None` → `Руководитель группы по эксплуатации магистрального трубопровода`
+  - `professions[6].ork_level`: `None` → `6`
+  - `professions[7].name`: `None` → `Начальник участка по эксплуатации магистрального трубопровода`
+  - `professions[7].ork_level`: `None` → `6`
+  - `categories.official.oked[0]`: `None` → `H`
+  - `categories.official.oked[1]`: `None` → `49500`
+  - `categories.official.government_body`: `None` → `Министерство энергетики Республики Казахстан`
+  - `categories.official.ork_levels[0]`: `None` → `3`
+  - `categories.official.ork_levels[1]`: `None` → `4`
+  - `categories.official.ork_levels[2]`: `None` → `5`
+  - `categories.official.ork_levels[3]`: `None` → `6`
+  - `categories.official.year`: `None` → `2026`
+  - `categories.official.version`: `None` → `2`
+  - `categories.official.lifecycle_state`: `None` → `ACTIVE`
+  - `source.registry_url` изменено
+  - `source.page_url`: `None` → `https://career.enbek.kz/ru/api/professionalstandart/1713`
+  - `source.pdf_url`: `None` → `https://career.enbek.kz/ru/api/professionalstandart/1713/download`
+  - `hashes.metadata_sha256`: `None` → `c25eabdf3010bb4c8110df803d411275207bf3ee0e70f32d980f04d12c3370e5`
+  - `hashes.pdf_sha256`: `None` → `37e84322a30e591d6ee6223c04a381ff5e8507661412c237d93da7f707d58db6`
+  - `hashes.normalized_sha256`: `None` → `cbdbee129485fdb4943f968dfd148b44878f9554ef177dc0fea4bf745429eaac`
+  - `timestamps.first_seen_at`: `None` → `2026-12-15T04:23:00Z`
+  - `timestamps.last_seen_at`: `None` → `2026-12-15T04:23:00Z`
+  - `timestamps.last_changed_at`: `None` → `2026-12-15T04:23:00Z`
+
 ## 2026-12-07
 
 - **`NEW`** [R90020131](docs/standards/2072.md) — 

@@ -1,0 +1,77 @@
+{
+  "schema_version": "1",
+  "enbek_id": 1667,
+  "code": "A01210065",
+  "title": "Виноградарство",
+  "government_body": "Министерство сельского хозяйства Республики Казахстан",
+  "description": "Профессиональный стандарт «Виноградарство» разработан в соответствии со статьей 5 Закона Республики Казахстан «О профессиональных квалификациях». \nПрофессиональный стандарт предназначен для определения уровней квалификаций, необходимых для осуществления работниками определенного вида профессиональной деятельности, в том числе выполнения определённых трудовых функций, а также для применения при разработке образовательных программ организаций высшего, послевузовского, технического и профессионального образования.",
+  "version": 2,
+  "year": 2026,
+  "revision_date": "2029-10-26",
+  "oked": {
+    "section_code": "A",
+    "section_name": "Сельское, лесное и рыбное хозяйство",
+    "division_code": null,
+    "division_name": null,
+    "group_code": null,
+    "group_name": null,
+    "class_code": null,
+    "class_name": null,
+    "subclass_code": "01210",
+    "subclass_name": "Выращивание винограда"
+  },
+  "professions": [
+    {
+      "name": "Плодопитомниковод",
+      "ork_level": 4
+    },
+    {
+      "name": "Виноградарь-винодел",
+      "ork_level": 4
+    },
+    {
+      "name": "Техник по сельскохозяйственной технике",
+      "ork_level": 5
+    },
+    {
+      "name": "Виноградарь",
+      "ork_level": 4
+    },
+    {
+      "name": "Агроном-виноградарь",
+      "ork_level": 6
+    }
+  ],
+  "categories": {
+    "official": {
+      "oked": [
+        "A",
+        "01210"
+      ],
+      "government_body": "Министерство сельского хозяйства Республики Казахстан",
+      "ork_levels": [
+        4,
+        5,
+        6
+      ],
+      "year": 2026,
+      "version": 2,
+      "lifecycle_state": "ACTIVE"
+    }
+  },
+  "source": {
+    "registry_url": null,
+    "page_url": "https://career.enbek.kz/ru/api/professionalstandart/1667",
+    "pdf_url": "https://career.enbek.kz/ru/api/professionalstandart/1667/download"
+  },
+  "hashes": {
+    "metadata_sha256": "b19a9c5b6c3bfa993d5ea79055f892d9256f423d4a5a8fdd06b81b497a4c4152",
+    "pdf_sha256": "bca44ac4874d166460f9ab640c2fd4eaf972670631d237d5021130a03b4e811b",
+    "normalized_sha256": "4a2b57546848892841008bd1be96412ca3512c100aa5e0228f1a092867439b59"
+  },
+  "timestamps": {
+    "first_seen_at": "2026-12-15T04:23:00Z",
+    "last_seen_at": "2026-12-15T04:23:00Z",
+    "last_changed_at": "2026-12-15T04:23:00Z"
+  }
+}

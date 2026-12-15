@@ -1,0 +1,86 @@
+{
+  "schema_version": "1",
+  "enbek_id": 1700,
+  "code": "A01131062",
+  "title": "Выращивание овощей и картофеля",
+  "government_body": "Министерство сельского хозяйства Республики Казахстан",
+  "description": "Профессиональный стандарт «Выращивание овощей и картофеля» разработан в соответствии со статьей 5 Закона Республики Казахстан «О профессиональных квалификациях». \nПрофессиональный стандарт предназначен для определения уровней квалификаций, необходимых для осуществления работниками определенного вида профессиональной деятельности, в том числе выполнения определённых трудовых функций, а также для применения при разработке образовательных программ организаций высшего, послевузовского, технического и профессионального образования.",
+  "version": 2,
+  "year": 2026,
+  "revision_date": "2029-12-13",
+  "oked": {
+    "section_code": "A",
+    "section_name": "Сельское, лесное и рыбное хозяйство",
+    "division_code": null,
+    "division_name": null,
+    "group_code": null,
+    "group_name": null,
+    "class_code": null,
+    "class_name": null,
+    "subclass_code": "01131",
+    "subclass_name": "Выращивание картофеля и посадочного материала"
+  },
+  "professions": [
+    {
+      "name": "Квалифицированный рабочий по выращиванию овощей в открытом и закрытом грунте",
+      "ork_level": 4
+    },
+    {
+      "name": "Техник по сельскохозяйственной технике",
+      "ork_level": 5
+    },
+    {
+      "name": "Семеновод",
+      "ork_level": 4
+    },
+    {
+      "name": "Агроном",
+      "ork_level": 6
+    },
+    {
+      "name": "Главный агроном",
+      "ork_level": 8
+    },
+    {
+      "name": "Агроном-почвовед",
+      "ork_level": 6
+    },
+    {
+      "name": "Техник-плодоовощевод",
+      "ork_level": 5
+    }
+  ],
+  "categories": {
+    "official": {
+      "oked": [
+        "A",
+        "01131"
+      ],
+      "government_body": "Министерство сельского хозяйства Республики Казахстан",
+      "ork_levels": [
+        4,
+        5,
+        6,
+        8
+      ],
+      "year": 2026,
+      "version": 2,
+      "lifecycle_state": "ACTIVE"
+    }
+  },
+  "source": {
+    "registry_url": null,
+    "page_url": "https://career.enbek.kz/ru/api/professionalstandart/1700",
+    "pdf_url": "https://career.enbek.kz/ru/api/professionalstandart/1700/download"
+  },
+  "hashes": {
+    "metadata_sha256": "4a4b89bce66bb2affe5f6075fe11b1be839e0fd602eea78124869e51a0084603",
+    "pdf_sha256": "05f695d80e52b3fe77be97e1f0d536747bc2065ff8ed2507d7169e8894247d49",
+    "normalized_sha256": "2637a76c39dbdc73a1e606d78757d491fec0253df1dacc2ded033439e6d049da"
+  },
+  "timestamps": {
+    "first_seen_at": "2026-12-15T04:23:00Z",
+    "last_seen_at": "2026-12-15T04:23:00Z",
+    "last_changed_at": "2026-12-15T04:23:00Z"
+  }
+}

@@ -1,0 +1,77 @@
+{
+  "schema_version": "1",
+  "enbek_id": 1717,
+  "code": "A01240068",
+  "title": "Садоводческая деятельность",
+  "government_body": "Министерство сельского хозяйства Республики Казахстан",
+  "description": "Профессиональный стандарт «Садоводческая деятельность» разработан в соответствии со статьей 5 Закона Республики Казахстан «О профессиональных квалификациях». \nПрофессиональный стандарт предназначен для определения уровней квалификаций, необходимых для осуществления работниками определенного вида профессиональной деятельности, в том числе выполнения определённых трудовых функций, а также для применения при разработке образовательных программ организаций высшего, послевузовского, технического и профессионального образования.",
+  "version": 2,
+  "year": 2026,
+  "revision_date": "2029-10-26",
+  "oked": {
+    "section_code": "A",
+    "section_name": "Сельское, лесное и рыбное хозяйство",
+    "division_code": null,
+    "division_name": null,
+    "group_code": null,
+    "group_name": null,
+    "class_code": null,
+    "class_name": null,
+    "subclass_code": "01240",
+    "subclass_name": "Выращивание семечковых и косточковых плодов"
+  },
+  "professions": [
+    {
+      "name": "Фермер в садоводстве и питомниководстве",
+      "ork_level": 4
+    },
+    {
+      "name": "Тракторист-машинист сельскохозяйственного производства",
+      "ork_level": 3
+    },
+    {
+      "name": "Оператор по обслуживанию и эксплуатации систем капельного орошения",
+      "ork_level": 3
+    },
+    {
+      "name": "Садовод",
+      "ork_level": 4
+    },
+    {
+      "name": "Агроном",
+      "ork_level": 6
+    }
+  ],
+  "categories": {
+    "official": {
+      "oked": [
+        "A",
+        "01240"
+      ],
+      "government_body": "Министерство сельского хозяйства Республики Казахстан",
+      "ork_levels": [
+        3,
+        4,
+        6
+      ],
+      "year": 2026,
+      "version": 2,
+      "lifecycle_state": "ACTIVE"
+    }
+  },
+  "source": {
+    "registry_url": null,
+    "page_url": "https://career.enbek.kz/ru/api/professionalstandart/1717",
+    "pdf_url": "https://career.enbek.kz/ru/api/professionalstandart/1717/download"
+  },
+  "hashes": {
+    "metadata_sha256": "73ed65cceeb9e9bf15af517502f7ca68b27e22d4aef2a21c589233cb61a3265a",
+    "pdf_sha256": "f75ec965fae40ca52e287f4f9f3fcc655b4c772706fdb28a850e4c1a39c505fa",
+    "normalized_sha256": "fef95211e2ca3d57d1f49806f6cab2cdaefbdcc938c6aa33c1008c64246a0977"
+  },
+  "timestamps": {
+    "first_seen_at": "2026-12-15T04:23:00Z",
+    "last_seen_at": "2026-12-15T04:23:00Z",
+    "last_changed_at": "2026-12-15T04:23:00Z"
+  }
+}

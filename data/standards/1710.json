@@ -1,0 +1,79 @@
+{
+  "schema_version": "1",
+  "enbek_id": 1710,
+  "code": "H49500162",
+  "title": "Управление транспортом газа",
+  "government_body": "Министерство энергетики Республики Казахстан",
+  "description": "Профессиональный стандарт «Управление транспортом газа» разработан в соответствии со статьей 5 Закона Республики Казахстан «О профессиональных квалификациях» и применяется в сфере магистрального транспорта газа для признания профессиональной квалификации работников, определения содержания труда, проведения независимой оценки квалификаций и решения задач кадрового и производственного планирования.",
+  "version": 3,
+  "year": 2026,
+  "revision_date": "2029-12-31",
+  "oked": {
+    "section_code": "H",
+    "section_name": "Транспорт и складирование",
+    "division_code": null,
+    "division_name": null,
+    "group_code": null,
+    "group_name": null,
+    "class_code": null,
+    "class_name": null,
+    "subclass_code": "49500",
+    "subclass_name": "Деятельность трубопроводного транспорта"
+  },
+  "professions": [
+    {
+      "name": "Начальник производственно-технического отдела",
+      "ork_level": 6
+    },
+    {
+      "name": "Инженер по учету газа",
+      "ork_level": 6
+    },
+    {
+      "name": "Инженер по организации управления производством",
+      "ork_level": 6
+    },
+    {
+      "name": "Начальник линейно- производственного управления",
+      "ork_level": 6
+    },
+    {
+      "name": "Начальник производственно-технической службы",
+      "ork_level": 6
+    },
+    {
+      "name": "Инженер на производстве",
+      "ork_level": 6
+    }
+  ],
+  "categories": {
+    "official": {
+      "oked": [
+        "H",
+        "49500"
+      ],
+      "government_body": "Министерство энергетики Республики Казахстан",
+      "ork_levels": [
+        6
+      ],
+      "year": 2026,
+      "version": 3,
+      "lifecycle_state": "ACTIVE"
+    }
+  },
+  "source": {
+    "registry_url": null,
+    "page_url": "https://career.enbek.kz/ru/api/professionalstandart/1710",
+    "pdf_url": "https://career.enbek.kz/ru/api/professionalstandart/1710/download"
+  },
+  "hashes": {
+    "metadata_sha256": "baf0970dea88f21211b818112ca178a93b2c6c0668a8f3ef18071615dc4e1da8",
+    "pdf_sha256": "f22233df16a13d0d0ac52791c95a3b8ea577c3dabce8c64d9ca67cf94f28ad8c",
+    "normalized_sha256": "a68d0561aef6ee1fa86154a455778a12ecceed9bdfbf484b8a283e0bd50d97b8"
+  },
+  "timestamps": {
+    "first_seen_at": "2026-12-15T04:23:00Z",
+    "last_seen_at": "2026-12-15T04:23:00Z",
+    "last_changed_at": "2026-12-15T04:23:00Z"
+  }
+}

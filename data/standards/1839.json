@@ -1,0 +1,82 @@
+{
+  "schema_version": "1",
+  "enbek_id": 1839,
+  "code": "A01161069",
+  "title": "Выращивание хлопка-сырца",
+  "government_body": "Министерство сельского хозяйства Республики Казахстан",
+  "description": "Профессиональный стандарт «Выращивание хлопка-сырца» разработан в соответствии со статьей 5 Закона Республики Казахстан «О профессиональных квалификациях». \nПрофессиональный стандарт предназначен для определения уровней квалификаций, необходимых для осуществления работниками определенного вида профессиональной деятельности, в том числе выполнения определенных трудовых функций, а также при разработке образовательных программ организаций высшего, послевузовского, технического и профессионального образования.",
+  "version": 2,
+  "year": 2026,
+  "revision_date": "2029-10-26",
+  "oked": {
+    "section_code": "A",
+    "section_name": "Сельское, лесное и рыбное хозяйство",
+    "division_code": null,
+    "division_name": null,
+    "group_code": null,
+    "group_name": null,
+    "class_code": null,
+    "class_name": null,
+    "subclass_code": "01162",
+    "subclass_name": "Выращивание прядильных культур и их семян"
+  },
+  "professions": [
+    {
+      "name": "Техник-мелиоратор",
+      "ork_level": 5
+    },
+    {
+      "name": "Агроном по орошаемому земле- и водопользованию",
+      "ork_level": 6
+    },
+    {
+      "name": "Работник по борьбе с вредителями",
+      "ork_level": 3
+    },
+    {
+      "name": "Протравщик хлопковых семян",
+      "ork_level": 4
+    },
+    {
+      "name": "Квалифицированный сельскохозяйственный рабочий (полевые культуры)",
+      "ork_level": 4
+    },
+    {
+      "name": "Агроном по защите растений",
+      "ork_level": 6
+    }
+  ],
+  "categories": {
+    "official": {
+      "oked": [
+        "A",
+        "01162"
+      ],
+      "government_body": "Министерство сельского хозяйства Республики Казахстан",
+      "ork_levels": [
+        3,
+        4,
+        5,
+        6
+      ],
+      "year": 2026,
+      "version": 2,
+      "lifecycle_state": "ACTIVE"
+    }
+  },
+  "source": {
+    "registry_url": null,
+    "page_url": "https://career.enbek.kz/ru/api/professionalstandart/1839",
+    "pdf_url": "https://career.enbek.kz/ru/api/professionalstandart/1839/download"
+  },
+  "hashes": {
+    "metadata_sha256": "d73cbb107dfd033c0745b51035102ded30989f96a70b46ae9691d5443434f4c4",
+    "pdf_sha256": "8998978a6bbbaa8558f3f8cc56a2e0ff4a136dee37b41be4f9f01f3177c794eb",
+    "normalized_sha256": "d2efcbee2532fea9f5f524a3e13bc19b47f93771537be02ab6264d6e51a66ff6"
+  },
+  "timestamps": {
+    "first_seen_at": "2026-12-15T04:23:00Z",
+    "last_seen_at": "2026-12-15T04:23:00Z",
+    "last_changed_at": "2026-12-15T04:23:00Z"
+  }
+}
